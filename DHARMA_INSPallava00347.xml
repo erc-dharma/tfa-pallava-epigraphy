@@ -5,106 +5,108 @@
 <?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="eng">
-	<teiHeader>
-		<fileDesc>
-			<titleStmt>
-				<title>Nemali, time of Aparājitavarman, year 10</title>
-			    <respStmt>
-			        <resp key="creator">author of digital edition</resp>
-			        <persName ref="part:emfr">
-			            <forename>Emmanuel</forename>
-			            <surname>Francis</surname>
-			        </persName>
-			    </respStmt>
-			<funder>European Research Council (ERC), grant agreement no 809994</funder></titleStmt>
-			<publicationStmt>
-				<authority><ref target="https://dharmalekha.info">DHARMA</ref></authority>
-				<pubPlace>Paris, CEIAS</pubPlace>
-				<idno type="filename">DHARMA_INSPallava00347.xml</idno>
-				<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
-				<date from="2019" to="2026">2019-2026</date>
-			</publicationStmt>
-<sourceDesc>
-	<msDesc>
-		<msIdentifier><repository>as per external metadata</repository></msIdentifier>
-		<msContents>
-			<summary>See <bibl><ptr target="bib:ARIE1939-1943"/></bibl> (p. 174): <quote>Ends of lines built in. Records gift of 1000 <foreign>kuḻi</foreign>s of land in the village of Ciṅkapura to the temples of god Tiru<unclear>mēṟ-ṟaḷi</unclear>tēvar and another (name lost) at Neṉmali for sounding music during the <foreign>śrībali</foreign> service by Cāttantai Cuttamallaṉ alias  Pallavaraiyaṉ.</quote></summary>
-		</msContents>
-		<physDesc>
-			<handDesc>
-				<p/>
-			</handDesc>
-		</physDesc>
-	</msDesc>
-</sourceDesc>
-		</fileDesc>
-		<encodingDesc>
-         <p>Encoded in TEI/EpiDoc according to the <ref target="https://hal.science/halshs-02888186">DHARMA Encoding Guide for Documentary Editions, version 2</ref></p>
-      </encodingDesc>
-		<revisionDesc>
-			<change who="part:emfr" when="2024-04-18" status="draft">Creation of the file</change>
-		</revisionDesc>
-	</teiHeader>
-	<text xml:space="preserve">
-      <body>
-
-<div type="edition" xml:lang="tam-Latn" rendition="class:tamil maturity:83215">
-         	
-   <p>
-      [text not available]
-   </p>
-	
-</div>
-
-<!--<div type="apparatus">
-      		
-</div>
-      	
-<div type="translation" resp="part:emfr">
-      		
-</div>-->
-      	
-<div type="commentary">      		
-	<p>See <bibl><ptr target="bib:ARIE1939-1943"/></bibl> (p. 230): <quote>The Pallava king Aparājita is represented by a record dated in the l0th
-				regnal year from the Vaikuṇṭhavāsa-Perumāḷ temple at Nemmali in the Tiruttani
-				division of the Chittoor District (No. 154 of 1942-43). It records a gift of land for playing musical instruments during
-				the <foreign>śrībali</foreign> ceremonies in the four temples
-				(of the place), by Cāttantai Cuttamallaṉ <hi rend="italic">alias</hi> Aṇuttirappallavaraiyaṉ of
-				Ciṅkapuram. This temple is of the apsidal type like the Viīraṭṭāṇēśvara temple
-				at Tiruttani which is close by and is known to have been raised in the time of
-				this Pallava king (S.I.I., Vol. XII, Introd. p. vii). The Vaikuṇṭhavāsa-Perumāḷ
-				temple may be taken as a representative type of late Pallava architecture, as
-				the present inscription of Aparājita is the earliest in it.</quote></p>
-</div>
-      	
-<div type="bibliography">
-	
-	<p>Reported in <bibl><ptr target="bib:ARIE1934-1935"/></bibl> (ARIE/1939-1943/B/1941-1942/154) and in <bibl><ptr target="bib:Mahalingam1988_01"/></bibl> (IP 347).</p>
-	<p>ASI transcript and estampage, if any, yet to be consulted.</p>
-	
-	<listBibl type="primary">
-		
-		<bibl n="IP">
-			<ptr target="bib:Mahalingam1988_01"/>
-			<citedRange unit="item">347</citedRange>
-			<citedRange unit="page">746</citedRange>
-		</bibl>
-		
-	</listBibl>
-	
-	<listBibl type="secondary">
-		
-		<bibl>
-			<ptr target="bib:ARIE1934-1935"/>
-			<citedRange unit="page">174, 230 (§8)</citedRange>
-			<citedRange unit="appendix">B/1941-1942</citedRange>
-			<citedRange unit="item">154</citedRange>
-		</bibl>              
-		
-	</listBibl>
-   
-</div>
-
-      </body>
-  </text>
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Nemali, time of Aparājitavarman, year 10</title>
+                <respStmt>
+                    <resp key="creator">author of digital edition</resp>
+                    <persName ref="part:emfr">
+                        <forename>Emmanuel</forename>
+                        <surname>Francis</surname>
+                    </persName>
+                </respStmt>
+                <funder>European Research Council (ERC), grant agreement no 809994</funder></titleStmt>
+            <publicationStmt>
+                <authority><ref target="https://dharmalekha.info">DHARMA</ref></authority>
+                <pubPlace>Paris, CEIAS</pubPlace>
+                <idno type="filename">DHARMA_INSPallava00347.xml</idno>
+                <availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+                <date from="2019" to="2026">2019-2026</date>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier><repository>as per external metadata</repository></msIdentifier>
+                    <msContents>
+                        <summary>See <bibl><ptr target="bib:ARIE1939-1943"/></bibl> (p. 174): <quote>Ends of lines built in. Records gift of 1000 <foreign>kuḻi</foreign>s of land in the village of Ciṅkapura to the temples of god Tiru<unclear>mēṟ-ṟaḷi</unclear>tēvar and another (name lost) at Neṉmali for sounding music during the <foreign>śrībali</foreign> service by Cāttantai Cuttamallaṉ alias  Pallavaraiyaṉ.</quote></summary>
+                    </msContents>
+                    <physDesc>
+                        <handDesc>
+                            <p/>
+                        </handDesc>
+                    </physDesc>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded in TEI/EpiDoc according to the <ref target="https://hal.science/halshs-02888186">DHARMA Encoding Guide for Documentary Editions, version 2</ref></p>
+        </encodingDesc>
+        <revisionDesc>
+            <change who="part:emfr" when="2024-04-18" status="draft">Creation of the file</change>
+        </revisionDesc>
+    </teiHeader>
+    <text xml:space="preserve">
+        <body>
+            
+            <div type="edition" xml:lang="tam-Latn" rendition="class:tamil maturity:83215">
+                
+                <ab>
+                    <lb n="1"/><hi rend="grantha">svasti śrī</hi>
+                </ab>
+                
+                <p>
+                    kōṉ <hi rend="grantha">Aparāji</hi>tava<hi rend="grantha">nma</hi><reg>ṟ</reg>ku yāṇṭu patt-āvatu
+                </p>
+                <p>
+                    kuṉṟavattaṉa-kōṭṭattu Illatūr-nāṭṭu neṉma <gap reason="lost"/>
+                    <lb n="2"/>nāṭṭu ciṅkapurattil cāttantai <hi rend="grantha">śuddhama</hi>llaṉ-ākiya Aṇuttira-pallavaraiyaṉ-ēṉ Iv-ūr tiru <seg type="aksara"><seg type="component" subtype="body"><gap reason="lost" quantity="1" unit="component"/></seg>e</seg> <gap reason="lost"/>
+                    <lb n="3"/><hi rend="grantha">de</hi>vaṟkum Iraṇṭu <hi rend="grantha">śrī</hi>-kōyilukkum <hi rend="grantha">trisandhi</hi> mukkālum vaḻuvāmai <hi rend="grantha">śrī-bali</hi>-k kēṭṭuvat' āka vi <gap reason="lost"/>
+                    <lb n="4"/>ṭu vaitta <hi rend="grantha">bhūmi</hi> pu<hi rend="check">ḷi</hi>yoṭṭai maṭai niṉṟum teṟku nōkki poṉ vaḻiyiṉ kiḻakku Āyiratt' aiññūṟu kuḻi <gap reason="lost"/>
+                </p>
+                
+            </div>
+            
+            <div type="apparatus">
+                
+            </div>
+            
+            <div type="translation" resp="part:emfr">
+                
+            </div>
+            
+            <div type="commentary">      		
+                <p>The ends of lines are built in.</p>
+                <p>See <bibl><ptr target="bib:ARIE1939-1943"/></bibl> (p. 230): <quote>The Pallava king Aparājita is represented by a record dated in the l0th regnal year from the Vaikuṇṭhavāsa-Perumāḷ temple at Nemmali in the Tiruttani division of the Chittoor District (No. 154 of 1942-43). It records a gift of land for playing musical instruments during the <foreign>śrībali</foreign> ceremonies in the four temples (of the place), by Cāttantai Cuttamallaṉ <hi rend="italic">alias</hi> Aṇuttirappallavaraiyaṉ of Ciṅkapuram. This temple is of the apsidal type like the Vīraṭṭāṇēśvara temple at Tiruttani which is close by and is known to have been raised in the time of this Pallava king (S.I.I., Vol. XII, Introd. p. vii). The Vaikuṇṭhavāsa-Perumāḷ temple may be taken as a representative type of late Pallava architecture, as the present inscription of Aparājita is the earliest in it.</quote></p>
+            </div>
+            
+            <div type="bibliography">
+                
+                <p>Reported in <bibl><ptr target="bib:ARIE1934-1935"/></bibl> (ARIE/1939-1943/B/1941-1942/154) and in <bibl><ptr target="bib:Mahalingam1988_01"/></bibl> (IP 347).</p>
+                <p>This edition by Emmanuel Francis, based on the ASI estampage available on BharatSHRI.</p>
+                
+                <listBibl type="primary">
+                    
+                    <bibl n="IP">
+                        <ptr target="bib:Mahalingam1988_01"/>
+                        <citedRange unit="item">347</citedRange>
+                        <citedRange unit="page">746</citedRange>
+                    </bibl>
+                    
+                </listBibl>
+                
+                <listBibl type="secondary">
+                    
+                    <bibl>
+                        <ptr target="bib:ARIE1934-1935"/>
+                        <citedRange unit="page">174, 230 (§8)</citedRange>
+                        <citedRange unit="appendix">B/1941-1942</citedRange>
+                        <citedRange unit="item">154</citedRange>
+                    </bibl>              
+                    
+                </listBibl>
+                
+            </div>
+            
+        </body>
+    </text>
 </TEI>
