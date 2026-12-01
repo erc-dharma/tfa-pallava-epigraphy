@@ -5,108 +5,136 @@
 <?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="eng">
-	<teiHeader>
-		<fileDesc>
-			<titleStmt>
-				<title>Tiṉṉaṉūr, time of Dantivarman, year 9</title>
-			    <respStmt>
-			        <resp key="creator">author of digital edition</resp>
-			        <persName ref="part:emfr">
-			            <forename>Emmanuel</forename>
-			            <surname>Francis</surname>
-			        </persName>
-			    </respStmt>
-			<funder>European Research Council (ERC), grant agreement no 809994</funder></titleStmt>
-			<publicationStmt>
-				<authority><ref target="https://dharmalekha.info">DHARMA</ref></authority>
-				<pubPlace>Paris, CEIAS</pubPlace>
-				<idno type="filename">DHARMA_INSPallava00324.xml</idno>
-				<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
-				<date from="2019" to="2026">2019-2026</date>
-			</publicationStmt>
-<sourceDesc>
-	<msDesc>
-		<msIdentifier><repository>as per external metadata</repository></msIdentifier>
-		<msContents>
-			<summary>Lamp pillar inscription. See <bibl><ptr target="bib:ARIE1937-1938"/></bibl>: <quote>Highly damaged. Mentions the <foreign>sabhā</foreign> of Niṉṟavūr.</quote></summary>
-		</msContents>
-		<physDesc>
-			<handDesc>
-				<p/>
-			</handDesc>
-		</physDesc>
-	</msDesc>
-			</sourceDesc>
-		</fileDesc>
-		<encodingDesc>
-         <p>Encoded in TEI/EpiDoc according to the <ref target="https://hal.science/halshs-02888186">DHARMA Encoding Guide for Documentary Editions, version 2</ref></p>
-      </encodingDesc>
-		<revisionDesc>
-			<change who="part:emfr" when="2024-03-17" status="draft">Creation of the file</change>
-		</revisionDesc>
-	</teiHeader>
-	<text xml:space="preserve">
-      <body>
-
-<div type="edition" xml:lang="tam-Latn" rendition="class:tamil maturity:83215">
-         	
-   <p>
-      [text not available]
-   </p>
-	
-</div>
-
-      	<!--<div type="apparatus">
-      		
-      	</div>
-      	
-      	<div type="translation" resp="part:emfr">
-      		
-      	</div>-->
-      	
-<div type="commentary">
-      		
-	<p>
-		See <bibl><ptr target="bib:ARIE1937-1938"/></bibl> (p. 86, §22) notes:<note>Text standardised according to DHARMA transliteration scheme.</note>
-		<quote>It mentions
-			the <foreign>sabhā</foreign> of Niṉṟavūr which was evidently
-			the old name of the village (Tiruniṉṟavūr) which has become the modern
-			Tiṉṉaṉūr. This Niṉṟavūr should be identical with the village of the same
-			mentioned in No. 176 of 1930 from Piḷḷaippākkam in the same taluk, which
-			registers a regulation framed by the assembly of Niṉṟavūr. The slab on which
-			this latter record is engraved had apparently belonged to this village and
-			may have later found its way to Piḷḷaippākkam.</quote>
-	</p>
-</div>
-      	
-<div type="bibliography">
-	
-	<p>Reported in <bibl><ptr target="bib:ARIE1937-1938"/></bibl> (ARIE/1937-1938/B/1937-1938/168) and in <bibl><ptr target="bib:Mahalingam1988_01"/></bibl> (IP 324).</p>
-	<p>ASI transcript and estampage, if any, yet to be consulted.</p>
-	
-	<listBibl type="primary">
-		
-		<bibl n="IP">
-			<ptr target="bib:Mahalingam1988_01"/>
-			<citedRange unit="item">324</citedRange>
-			<citedRange unit="page">723</citedRange>
-		</bibl>
-		
-	</listBibl>
-	
-	<listBibl type="secondary">
-		
-		<bibl>
-			<ptr target="bib:ARIE1937-1938"/>
-			<citedRange unit="page">25, 86 (§22)</citedRange>
-			<citedRange unit="appendix">B/1937-1938</citedRange>
-			<citedRange unit="item">168</citedRange>
-		</bibl>              
-      
-   </listBibl>
-   
-</div>
-
-      </body>
-  </text>
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Tiṉṉaṉūr, time of Dantivarman, year 9</title>
+                <respStmt>
+                    <resp key="creator">author of digital edition</resp>
+                    <persName ref="part:emfr">
+                        <forename>Emmanuel</forename>
+                        <surname>Francis</surname>
+                    </persName>
+                </respStmt>
+                <funder>European Research Council (ERC), grant agreement no 809994</funder></titleStmt>
+            <publicationStmt>
+                <authority><ref target="https://dharmalekha.info">DHARMA</ref></authority>
+                <pubPlace>Paris, CEIAS</pubPlace>
+                <idno type="filename">DHARMA_INSPallava00324.xml</idno>
+                <availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+                <date from="2019" to="2026">2019-2026</date>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier><repository>as per external metadata</repository></msIdentifier>
+                    <msContents>
+                        <summary>Lamp pillar inscription.</summary>
+                    </msContents>
+                    <physDesc>
+                        <handDesc>
+                            <p/>
+                        </handDesc>
+                    </physDesc>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded in TEI/EpiDoc according to the <ref target="https://hal.science/halshs-02888186">DHARMA Encoding Guide for Documentary Editions, version 2</ref></p>
+        </encodingDesc>
+        <revisionDesc>
+            <change who="part:emfr" when="2024-03-17" status="draft">Creation of the file</change>
+        </revisionDesc>
+    </teiHeader>
+    <text xml:space="preserve">
+        <body>
+            
+            <div type="edition" xml:lang="tam-Latn" rendition="class:tamil maturity:83215">
+                
+                <ab>
+                    <lb n="1"/><hi rend="grantha">svasti śrī</hi>
+                </ab>
+                
+                <p>
+                    <hi rend="grantha">d</hi>anti-pa
+                    <lb n="2" break="no"/><hi rend="grantha">nmaṟ</hi>ku yāṇṭu O
+                    <lb n="3" break="no"/>ṉpat-āvatu
+                </p>
+                
+                <p>
+                    niṉ
+                    <lb n="4" break="no"/>ṟavūr <hi rend="grantha">sa<unclear>bhai</unclear></hi>yōm
+                    <lb n="5"/>Eḻuttu
+                </p>
+                <p>
+                    <unclear>E</unclear>mm<choice><orig>u</orig><reg>ū</reg></choice>r
+                    
+                    <lb n="6"/><gap reason="lost" quantity="1" unit="line"/>
+                    <lb n="7"/><gap reason="lost" quantity="1" unit="line"/>
+                    <lb n="8"/><gap reason="lost" quantity="1" unit="line"/>
+                    <lb n="9"/><gap reason="lost" quantity="1" unit="line"/>
+                    <lb n="10"/><gap reason="lost" quantity="1" unit="line"/>
+                    <lb n="11"/><gap reason="lost" quantity="1" unit="line"/>
+                    <lb n="12"/><gap reason="lost" quantity="6" unit="character"/> m
+                    <lb n="13"/>pa<gap reason="lost" quantity="6" unit="character"/>
+                    <lb n="14" break="no"/>ṟṟi caru <gap reason="lost" quantity="3" unit="character"/> ār ā
+                    <lb n="15" break="no"/>ṭṭi p<gap reason="lost" quantity="5" unit="character"/>
+                    <lb n="16"/><supplied reason="lost">E</supplied><unclear>ḻu</unclear>ti <gap reason="lost" quantity="5" unit="character"/> 
+                </p>
+                
+            </div>
+            
+            <!--<div type="apparatus">
+                
+                </div>
+                
+                <div type="translation" resp="part:emfr">
+                
+                </div>-->
+            
+            <div type="commentary">
+                
+                <p> <bibl><ptr target="bib:ARIE1937-1938"/></bibl>: <quote>Highly damaged. Mentions the <foreign>sabhā</foreign> of Niṉṟavūr.</quote></p>
+                
+                <p><bibl><ptr target="bib:ARIE1937-1938"/></bibl> (p. 86, §22) notes:
+                    <quote>It mentions the <foreign>sabhā</foreign> of Niṉṟavūr which was evidently
+                        the old name of the village (Tiruniṉṟavūr) which has become the modern
+                        Tiṉṉaṉūr. This Niṉṟavūr should be identical with the village of the same
+                        mentioned in No. 176 of 1930 from Piḷḷaippākkam in the same taluk, which
+                        registers a regulation framed by the assembly of Niṉṟavūr. The slab on which
+                        this latter record is engraved had apparently belonged to this village and
+                        may have later found its way to Piḷḷaippākkam.</quote>
+                </p>
+            </div>
+            
+            <div type="bibliography">
+                
+                <p>Reported in <bibl><ptr target="bib:ARIE1937-1938"/></bibl> (ARIE/1937-1938/B/1937-1938/168) and in <bibl><ptr target="bib:Mahalingam1988_01"/></bibl> (IP 324).</p>
+                <p>ASI transcript and estampage, if any, yet to be consulted.</p>
+                <p>This edition by Emmanuel Francis based on the ASI estampage and transcript available on BharatSHRI.</p>
+                
+                <listBibl type="primary">
+                    
+                    <bibl n="IP">
+                        <ptr target="bib:Mahalingam1988_01"/>
+                        <citedRange unit="item">324</citedRange>
+                        <citedRange unit="page">723</citedRange>
+                    </bibl>
+                    
+                </listBibl>
+                
+                <listBibl type="secondary">
+                    
+                    <bibl>
+                        <ptr target="bib:ARIE1937-1938"/>
+                        <citedRange unit="page">25, 86 (§22)</citedRange>
+                        <citedRange unit="appendix">B/1937-1938</citedRange>
+                        <citedRange unit="item">168</citedRange>
+                    </bibl>              
+                    
+                </listBibl>
+                
+            </div>
+            
+        </body>
+    </text>
 </TEI>
