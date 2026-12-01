@@ -28,7 +28,7 @@
                 <msDesc>
                     <msIdentifier><repository>as per external metadata</repository></msIdentifier>
                     <msContents>
-                        <summary>See <bibl><ptr target="bib:ARIE1939-1943"/></bibl> (p. 174): <quote>Ends of lines built in. Records gift of 1000 <foreign>kuḻi</foreign>s of land in the village of Ciṅkapura to the temples of god Tiru<unclear>mēṟ-ṟaḷi</unclear>tēvar and another (name lost) at Neṉmali for sounding music during the <foreign>śrībali</foreign> service by Cāttantai Cuttamallaṉ alias  Pallavaraiyaṉ.</quote></summary>
+                        <summary></summary>
                     </msContents>
                     <physDesc>
                         <handDesc>
@@ -60,7 +60,7 @@
                 <p>
                     kuṉṟavattaṉa-kōṭṭattu Illatūr-nāṭṭu neṉma <gap reason="lost"/>
                     <lb n="2"/>nāṭṭu ciṅkapurattil cāttantai <hi rend="grantha">śuddhama</hi>llaṉ-ākiya Aṇuttira-pallavaraiyaṉ-ēṉ Iv-ūr tiru <seg type="aksara"><seg type="component" subtype="body"><gap reason="lost" quantity="1" unit="component"/></seg>e</seg> <gap reason="lost"/>
-                    <lb n="3"/><hi rend="grantha">de</hi>vaṟkum Iraṇṭu <hi rend="grantha">śrī</hi>-kōyilukkum <hi rend="grantha">trisandhi</hi> mukkālum vaḻuvāmai <hi rend="grantha">śrī-bali</hi>-k kēṭṭuvat' āka vi <gap reason="lost"/>
+                    <lb n="3"/><hi rend="grantha">de</hi>vaṟkum Iraṇṭu <hi rend="grantha">śrī</hi>-kōyilukkum <hi rend="grantha">trisandhi</hi> mukkālum vaḻuvāmai <hi rend="grantha">śrī-bali</hi>-k koṭṭuvat' āka vi <gap reason="lost"/>
                     <lb n="4"/>ṭu vaitta <hi rend="grantha">bhūmi</hi> pu<hi rend="check">ḷi</hi>yoṭṭai maṭai niṉṟum teṟku nōkki poṉ vaḻiyiṉ kiḻakku Āyiratt' aiññūṟu kuḻi <gap reason="lost"/>
                 </p>
                 
@@ -76,7 +76,8 @@
             
             <div type="commentary">      		
                 <p>The ends of lines are built in.</p>
-                <p>See <bibl><ptr target="bib:ARIE1939-1943"/></bibl> (p. 230): <quote>The Pallava king Aparājita is represented by a record dated in the l0th regnal year from the Vaikuṇṭhavāsa-Perumāḷ temple at Nemmali in the Tiruttani division of the Chittoor District (No. 154 of 1942-43). It records a gift of land for playing musical instruments during the <foreign>śrībali</foreign> ceremonies in the four temples (of the place), by Cāttantai Cuttamallaṉ <hi rend="italic">alias</hi> Aṇuttirappallavaraiyaṉ of Ciṅkapuram. This temple is of the apsidal type like the Vīraṭṭāṇēśvara temple at Tiruttani which is close by and is known to have been raised in the time of this Pallava king (S.I.I., Vol. XII, Introd. p. vii). The Vaikuṇṭhavāsa-Perumāḷ temple may be taken as a representative type of late Pallava architecture, as the present inscription of Aparājita is the earliest in it.</quote></p>
+                <p><bibl><ptr target="bib:ARIE1939-1943"/></bibl> (p. 174): <quote>Ends of lines built in. Records gift of 1000 <foreign>kuḻi</foreign>s of land in the village of Ciṅkapura to the temples of god Tiru<unclear>mēṟ-ṟaḷi</unclear>tēvar and another (name lost) at Neṉmali for sounding music during the <foreign>śrībali</foreign> service by Cāttantai Cuttamallaṉ alias  Pallavaraiyaṉ.</quote></p>
+                <p><bibl><ptr target="bib:ARIE1939-1943"/></bibl> (p. 230): <quote>The Pallava king Aparājita is represented by a record dated in the l0th regnal year from the Vaikuṇṭhavāsa-Perumāḷ temple at Nemmali in the Tiruttani division of the Chittoor District (No. 154 of 1942-43). It records a gift of land for playing musical instruments during the <foreign>śrībali</foreign> ceremonies in the four temples (of the place), by Cāttantai Cuttamallaṉ <hi rend="italic">alias</hi> Aṇuttirappallavaraiyaṉ of Ciṅkapuram. This temple is of the apsidal type like the Vīraṭṭāṇēśvara temple at Tiruttani which is close by and is known to have been raised in the time of this Pallava king (S.I.I., Vol. XII, Introd. p. vii). The Vaikuṇṭhavāsa-Perumāḷ temple may be taken as a representative type of late Pallava architecture, as the present inscription of Aparājita is the earliest in it.</quote></p>
             </div>
             
             <div type="bibliography">
