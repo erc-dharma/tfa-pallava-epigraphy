@@ -5,98 +5,119 @@
 <?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="eng">
-	<teiHeader>
-		<fileDesc>
-			<titleStmt>
-				<title>Veṇmaṇi, hero-stone, time of [name lost], year [figure lost]</title>
-				<respStmt>
-					<resp key="creator">author of digital edition</resp>
-					<persName ref="part:emfr">
-						<forename>Emmanuel</forename>
-						<surname>Francis</surname>
-					</persName>
-				</respStmt>
-			<funder>European Research Council (ERC), grant agreement no 809994</funder></titleStmt>
-			<publicationStmt>
-				<authority><ref target="https://dharmalekha.info">DHARMA</ref></authority>
-				<pubPlace>Paris, CEIAS</pubPlace>
-				<idno type="filename">DHARMA_INSPallava00373.xml</idno>
-				<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
-				<date from="2019" to="2026">2019-2026</date>
-			</publicationStmt>
-<sourceDesc>
-	<msDesc>
-		<msIdentifier><repository>as per external metadata</repository></msIdentifier>
-		<msContents>
-			<summary>Hero-stone inscription commemorating the death of a hero. See <bibl><ptr target="bib:ARIE1939-1943"/></bibl> (p. 142): <quote>In characters of the 9th century A.D. Engraved above the figure of a warrior represented with a shield in the left hand and a scimitar in the right. Records the death of Kaṇavayaṉ, the disciple of the preceptor (Ācāṉ) Teṉṉavaṉ, when Veṅmaṇi was destroyed in the time of Valluvik-Kaṅkaraiyar.</quote>
-			</summary>
-		</msContents>
-		<physDesc>
-			<handDesc>
-				<p/>
-			</handDesc>
-		</physDesc>
-	</msDesc>
-</sourceDesc>
-		</fileDesc>
-		<encodingDesc>
-         <p>Encoded in TEI/EpiDoc according to the <ref target="https://hal.science/halshs-02888186">DHARMA Encoding Guide for Documentary Editions, version 2</ref></p>
-      </encodingDesc>
-		<revisionDesc>
-			<change who="part:emfr" when="2024-04-19" status="draft">Creation of the file</change>
-		</revisionDesc>
-	</teiHeader>
-	<text xml:space="preserve">
-      <body>
-
-<div type="edition" xml:lang="tam-Latn" rendition="class:tamil maturity:83215">
-         	
-   <p>
-      [text not available]
-   </p>
-	
-</div>
-
-<!--<div type="apparatus">
-      		
-</div>
-      	
-<div type="translation" resp="part:emfr">
-      		
-</div>-->
-      	
-<div type="commentary">      		
-	<p>See <bibl><ptr target="bib:ARIE1939-1943"/></bibl> (p. 272): <quote>An inscription of the 9th century AD. from Veṇmaṇi, North Arcot District, engraved over the figure of a warrior holding a child<note resp="part:emfr">That is, typo for shield.</note> in the left hand and a scimitar in the right, mentions the destruction of the village in the time of Vallivik-Kaṅkaraiyar who was probably a Gaṅga chieftain ruling the region (No. 116 of 1941-42). It may be observed that a verse inscription (13th century A.D.) from Tiruvaṇṇāmalai in the same district (No. 507 of 1902) mentionns the Bāṇa chief Poṉparappiṉāṉ <hi rend="italic">alias</hi> Makataipperumāḷ as having had an engagement at Veṇmaṇippāṭi evidently Veṇmaṇi of the above record.</quote></p>
-</div>
-      	
-<div type="bibliography">
-	
-	<p>Reported in <bibl><ptr target="bib:ARIE1939-1943"/></bibl> (ARIE/1939-1943/B/1941-1942/116) and in <bibl><ptr target="bib:Mahalingam1988_01"/></bibl> (IP 373).</p>
-	<p>ASI transcript and estampage, if any, yet to be consulted.</p>
-	
-	<listBibl type="primary">
-		
-		<bibl n="IP">
-			<ptr target="bib:Mahalingam1988_01"/>
-			<citedRange unit="item">373</citedRange>
-			<citedRange unit="page">772</citedRange>
-		</bibl>
-		
-	</listBibl>
-	
-	<listBibl type="secondary">
-		
-		<bibl n="ARIE">
-			<ptr target="bib:ARIE1939-1943"/>
-			<citedRange unit="page">142, 272 (§109)</citedRange>
-			<citedRange unit="appendix">B/1941-1942</citedRange>
-			<citedRange unit="item">116</citedRange>
-		</bibl>              
-      
-   </listBibl>
-   
-</div>
-
-      </body>
-  </text>
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Veṇmaṇi, hero-stone, time of Valluvikkaṅkaraiyar, no year</title>
+                <respStmt>
+                    <resp key="creator">author of digital edition</resp>
+                    <persName ref="part:emfr">
+                        <forename>Emmanuel</forename>
+                        <surname>Francis</surname>
+                    </persName>
+                </respStmt>
+                <funder>European Research Council (ERC), grant agreement no 809994</funder></titleStmt>
+            <publicationStmt>
+                <authority><ref target="https://dharmalekha.info">DHARMA</ref></authority>
+                <pubPlace>Paris, CEIAS</pubPlace>
+                <idno type="filename">DHARMA_INSPallava00373.xml</idno>
+                <availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+                <date from="2019" to="2026">2019-2026</date>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier><repository>as per external metadata</repository></msIdentifier>
+                    <msContents>
+                        <summary>Hero-stone inscription commemorating the death of a hero.
+                        </summary>
+                    </msContents>
+                    <physDesc>
+                        <handDesc>
+                            <p/>
+                        </handDesc>
+                    </physDesc>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded in TEI/EpiDoc according to the <ref target="https://hal.science/halshs-02888186">DHARMA Encoding Guide for Documentary Editions, version 2</ref></p>
+        </encodingDesc>
+        <revisionDesc>
+            <change who="part:emfr" when="2024-04-19" status="draft">Creation of the file</change>
+        </revisionDesc>
+    </teiHeader>
+    <text xml:space="preserve">
+        <body>
+            
+            <div type="edition" xml:lang="tam-Latn" rendition="class:tamil maturity:83215">
+                
+                <ab>
+                    <milestone n="A" unit="face" type="pagelike"/><label>Front side</label>
+                    <lb n="1"/><hi rend="grantha">svasti śrī</hi>
+                </ab>
+                
+                <p>
+                    valluvi-k-ka
+                    <lb n="2" break="no"/>ṅkaraiyar kālattu ve
+                    <lb n="3" break="no"/>ṇmaṇi Aḻiya-p-paṭṭā<supplied reason="omitted">r</supplied>
+                    <lb n="4"/>Ācāṉ ṟeṉṉavaṉukku
+                    <lb n="5"/>Aṭṭiṉa netto
+                    
+                    <milestone n="B" unit="face" type="pagelike" break="no"/><label>Back side</label>
+                    <lb n="6" break="no"/>ṟpaṭṭi Āḷā niṉṟa I
+                    <lb n="7" break="no"/>vaṉ vaḻi kaṇavaya
+                    <lb n="8" break="no"/>ṉu Ivv-ūr aḻiya
+                    <lb n="9" break="no"/>-p-paṭṭāṉ
+                </p>
+                
+                <p>
+                    Itu ra<hi rend="grantha">kṣi</hi>
+                    <lb n="210" break="no"/>ttār Aṭi Eṉ muṭi
+                </p>
+                
+            </div>
+            
+            <!--<div type="apparatus">
+                
+                </div>
+                
+                <div type="translation" resp="part:emfr">
+                
+                </div>-->
+            
+            <div type="commentary">      		
+                <p><bibl><ptr target="bib:ARIE1939-1943"/></bibl> (p. 142): <quote>In characters of the 9th century A.D. Engraved above the figure of a warrior represented with a shield in the left hand and a scimitar in the right. Records the death of Kaṇavayaṉ, the disciple of the preceptor (Ācāṉ) Teṉṉavaṉ, when Veṅmaṇi was destroyed in the time of Valluvik-Kaṅkaraiyar.</quote></p>
+                <p><bibl><ptr target="bib:ARIE1939-1943"/></bibl> (p. 272): <quote>An inscription of the 9th century AD. from Veṇmaṇi, North Arcot District, engraved over the figure of a warrior holding a child<note resp="part:emfr">That is, typo for shield.</note> in the left hand and a scimitar in the right, mentions the destruction of the village in the time of Vallivik-Kaṅkaraiyar who was probably a Gaṅga chieftain ruling the region (No. 116 of 1941-42). It may be observed that a verse inscription (13th century A.D.) from Tiruvaṇṇāmalai in the same district (No. 507 of 1902) mentionns the Bāṇa chief Poṉparappiṉāṉ <hi rend="italic">alias</hi> Makataipperumāḷ as having had an engagement at Veṇmaṇippāṭi evidently Veṇmaṇi of the above record.</quote></p>
+            </div>
+            
+            <div type="bibliography">
+                
+                <p>Reported in <bibl><ptr target="bib:ARIE1939-1943"/></bibl> (ARIE/1939-1943/B/1941-1942/116) and in <bibl><ptr target="bib:Mahalingam1988_01"/></bibl> (IP 373).</p>
+                <p>This edition by Emmanuel Francis, based on the ASI estampage and transcript available on BharatSHRI.</p>
+                
+                <listBibl type="primary">
+                    
+                    <bibl n="IP">
+                        <ptr target="bib:Mahalingam1988_01"/>
+                        <citedRange unit="item">373</citedRange>
+                        <citedRange unit="page">772</citedRange>
+                    </bibl>
+                    
+                </listBibl>
+                
+                <listBibl type="secondary">
+                    
+                    <bibl n="ARIE">
+                        <ptr target="bib:ARIE1939-1943"/>
+                        <citedRange unit="page">142, 272 (§109)</citedRange>
+                        <citedRange unit="appendix">B/1941-1942</citedRange>
+                        <citedRange unit="item">116</citedRange>
+                    </bibl>              
+                    
+                </listBibl>
+                
+            </div>
+            
+        </body>
+    </text>
 </TEI>
