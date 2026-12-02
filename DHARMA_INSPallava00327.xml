@@ -61,8 +61,8 @@
                 </p>
                 
                 <p>
-                    pāṇṭi-nāṭṭu <choice><unclear>v</unclear><unclear>p</unclear></choice>e
-                    <lb n="2" break="no"/><gap reason="lost"/> <unclear>yata</unclear> cāttaṉ peṇṇai vaṭakarai ma
+                    pāṇṭi-nāṭṭu pe
+                    <lb n="2" break="no"/><gap reason="lost"/> <unclear cert="low">yata</unclear> cāttaṉ peṇṇai vaṭakarai ma
                     <lb n="3" break="no"/>ṇalūr <supplied reason="lost">tiru</supplied>-Uḻu<supplied reason="lost"><choice><orig>ti</orig><reg>tī</reg></choice></supplied><hi rend="grantha">śva</hi>rattu <hi rend="grantha">mahāde</hi>varkku nantā-viḷakk' <choice><sic>ā</sic><corr>o</corr></choice>
                     <lb n="4" break="no"/>ṉriṉukku nicatam Uḻakku-p paṭi Erippat' āka ku
                     <lb n="5" break="no"/>ṭutta poṉ patiṉ Ai<choice><orig>ñ</orig><reg>ṅ</reg></choice>-kaḻañcu
@@ -73,13 +73,19 @@
                 
             </div>
             
-            <!--<div type="apparatus">
+            <div type="apparatus">
+                <listApp>
+                    <app loc="1">
+                        <lem>pe</lem>
+                        <rdg source="bib:ASI">ve</rdg>
+                        <note>Probably <foreign>pe<supplied reason="lost">ṇṇai</supplied></foreign>.</note>
+                    </app>
+                </listApp>
+            </div>
+            
+            <div type="translation" resp="part:emfr">
                 
-                </div>
-                
-                <div type="translation" resp="part:emfr">
-                
-                </div>-->
+            </div>
             
             <div type="commentary">
                 <p>
@@ -99,15 +105,19 @@
                 
                 <listBibl type="primary">
                     
-                    <bibl n="IP">
-                        <ptr target="bib:Mahalingam1988_01"/>
-                        <citedRange unit="item">327</citedRange>
-                        <citedRange unit="page">726</citedRange>
+                    <bibl n="ASI">
+                        <ptr target="bib:ASI"/>
                     </bibl>
                     
                 </listBibl>
                 
                 <listBibl type="secondary">     
+                    
+                    <bibl n="IP">
+                        <ptr target="bib:Mahalingam1988_01"/>
+                        <citedRange unit="item">327</citedRange>
+                        <citedRange unit="page">726</citedRange>
+                    </bibl>
                     
                     <bibl>
                         <ptr target="bib:ARIE1937-1938"/>
