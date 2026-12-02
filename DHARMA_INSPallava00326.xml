@@ -5,100 +5,111 @@
 <?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="eng">
-	<teiHeader>
-		<fileDesc>
-			<titleStmt>
-				<title>Ciṟunāvalūr, time of Nantippōttaraiyar, year 6</title>
-			    <respStmt>
-			        <resp key="creator">author of digital edition</resp>
-			        <persName ref="part:emfr">
-			            <forename>Emmanuel</forename>
-			            <surname>Francis</surname>
-			        </persName>
-			    </respStmt>
-			<funder>European Research Council (ERC), grant agreement no 809994</funder></titleStmt>
-			<publicationStmt>
-				<authority><ref target="https://dharmalekha.info">DHARMA</ref></authority>
-				<pubPlace>Paris, CEIAS</pubPlace>
-				<idno type="filename">DHARMA_INSPallava00326.xml</idno>
-				<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
-				<date from="2019" to="2026">2019-2026</date>
-			</publicationStmt>
-			<sourceDesc>
-				<msDesc>
-					<msIdentifier><repository>as per external metadata</repository></msIdentifier>
-					<msContents>
-						<summary>See <bibl>
-								<ptr target="bib:ARIE1939-1943"/>
-							</bibl>: <quote>Carelessly engraved and fragmentary. Mentions (village) Iracai.</quote></summary>
-					</msContents>
-					<physDesc>
-						<handDesc>
-							<p/>
-						</handDesc>
-					</physDesc>
-				</msDesc>
-			</sourceDesc>
-		</fileDesc>
-		<encodingDesc>
-         <p>Encoded in TEI/EpiDoc according to the <ref target="https://hal.science/halshs-02888186">DHARMA Encoding Guide for Documentary Editions, version 2</ref></p>
-      </encodingDesc>
-		<revisionDesc>
-			<change who="part:emfr" when="2024-03-18" status="draft">Creation of the file</change>
-		</revisionDesc>
-	</teiHeader>
-	<text xml:space="preserve">
-      <body>
-
-<div type="edition" xml:lang="tam-Latn" rendition="class:tamil maturity:83215">
-         	
-   <p>
-      [text not available]
-   </p>
-	
-</div>
-
-      	<!--<div type="apparatus">
-      		
-      	</div>
-      	
-      	<div type="translation" resp="part:emfr">
-      		
-      	</div>
-      	
-      	<div type="commentary">
-      	
-      	</div>-->
-      	
-<div type="bibliography">
-
-	<p>Reported in <bibl><ptr target="bib:ARIE1939-1943"/></bibl> (ARIE/1939-1943/B/1940-1941/206).</p>
-	<p>Summary in <bibl><ptr target="bib:Mahalingam1988_01"/></bibl> (IP 326).</p>
-	<p>ASI transcript and estampage, if any, yet to be consulted.</p>
-   
-   <listBibl type="primary">
-      
-      <bibl n="IP">
-         <ptr target="bib:Mahalingam1988_01"/>
-         <citedRange unit="item">326</citedRange>
-         <citedRange unit="page">725</citedRange>
-      </bibl>
-      
-   </listBibl>
-   
-   <listBibl type="secondary">     
-      
-      <bibl>
-         <ptr target="bib:ARIE1939-1943"/>
-         <citedRange unit="page">95</citedRange>
-         <citedRange unit="appendix">B/1940-1941</citedRange>
-         <citedRange unit="item">206</citedRange>
-      </bibl>              
-      
-   </listBibl>
-   
-</div>
-
-      </body>
-  </text>
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Ciṟunāvalūr, time of Nantippōttaraiyar, year 6</title>
+                <respStmt>
+                    <resp key="creator">author of digital edition</resp>
+                    <persName ref="part:emfr">
+                        <forename>Emmanuel</forename>
+                        <surname>Francis</surname>
+                    </persName>
+                </respStmt>
+                <funder>European Research Council (ERC), grant agreement no 809994</funder></titleStmt>
+            <publicationStmt>
+                <authority><ref target="https://dharmalekha.info">DHARMA</ref></authority>
+                <pubPlace>Paris, CEIAS</pubPlace>
+                <idno type="filename">DHARMA_INSPallava00326.xml</idno>
+                <availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+                <date from="2019" to="2026">2019-2026</date>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier><repository>as per external metadata</repository></msIdentifier>
+                    <msContents>
+                        <summary>See <bibl>
+                            <ptr target="bib:ARIE1939-1943"/>
+                        </bibl>: <quote>Carelessly engraved and fragmentary. Mentions (village) Iracai.</quote></summary>
+                    </msContents>
+                    <physDesc>
+                        <handDesc>
+                            <p/>
+                        </handDesc>
+                    </physDesc>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded in TEI/EpiDoc according to the <ref target="https://hal.science/halshs-02888186">DHARMA Encoding Guide for Documentary Editions, version 2</ref></p>
+        </encodingDesc>
+        <revisionDesc>
+            <change who="part:emfr" when="2024-03-18" status="draft">Creation of the file</change>
+        </revisionDesc>
+    </teiHeader>
+    <text xml:space="preserve">
+        <body>
+            
+            <div type="edition" xml:lang="tam-Latn" rendition="class:tamil maturity:83215">
+                
+                <ab>
+                    <lb n="1"/><hi rend="grantha">sva<unclear>sti</unclear> śrī</hi>
+                </ab>
+                <p>
+                    nan=tippōttarai
+                    <lb n="2" break="no"/><gap reason="lost"/> kku yāṇṭu Āṟ-āva<unclear>tu</unclear>
+                </p>
+                <p>
+                    <lb n="3"/><gap reason="lost"/> nāṭṭ
+                    <lb n="4"/><gap reason="lost"/> yarum Oru Iracai <unclear cert="low">vakaru</unclear>
+                    <lb n="5"/><gap reason="lost"/> <gap reason="illegible"/>
+                    <lb n="6"/><gap reason="lost"/> <gap reason="illegible"/>
+                    <lb n="7"/><gap reason="lost"/> <gap reason="illegible"/>
+                </p>
+                
+            </div>
+            
+            <!--<div type="apparatus">
+                
+                </div>
+                
+                <div type="translation" resp="part:emfr">
+                
+                </div>
+                
+                <div type="commentary">
+                
+                </div>-->
+            
+            <div type="bibliography">
+                
+                <p>Reported in <bibl><ptr target="bib:ARIE1939-1943"/></bibl> (ARIE/1939-1943/B/1940-1941/206).</p>
+                <p>Summary in <bibl><ptr target="bib:Mahalingam1988_01"/></bibl> (IP 326).</p>
+                <p>This edition by Emmanuel Francis based on the ASI estampage available on BharatSHRI.</p>
+                
+                <listBibl type="primary">
+                    
+                    <bibl n="IP">
+                        <ptr target="bib:Mahalingam1988_01"/>
+                        <citedRange unit="item">326</citedRange>
+                        <citedRange unit="page">725</citedRange>
+                    </bibl>
+                    
+                </listBibl>
+                
+                <listBibl type="secondary">     
+                    
+                    <bibl>
+                        <ptr target="bib:ARIE1939-1943"/>
+                        <citedRange unit="page">95</citedRange>
+                        <citedRange unit="appendix">B/1940-1941</citedRange>
+                        <citedRange unit="item">206</citedRange>
+                    </bibl>              
+                    
+                </listBibl>
+                
+            </div>
+            
+        </body>
+    </text>
 </TEI>
