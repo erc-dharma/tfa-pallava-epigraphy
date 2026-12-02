@@ -5,97 +5,125 @@
 <?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="eng">
-	<teiHeader>
-		<fileDesc>
-			<titleStmt>
-				<title>Kaḷiñcūr, time of Kampavikramavarman</title>
-			    <respStmt>
-			        <resp key="creator">author of digital edition</resp>
-			        <persName ref="part:emfr">
-			            <forename>Emmanuel</forename>
-			            <surname>Francis</surname>
-			        </persName>
-			    </respStmt>
-			<funder>European Research Council (ERC), grant agreement no 809994</funder></titleStmt>
-			<publicationStmt>
-				<authority><ref target="https://dharmalekha.info">DHARMA</ref></authority>
-				<pubPlace>Paris, CEIAS</pubPlace>
-				<idno type="filename">DHARMA_INSPallava00338.xml</idno>
-				<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
-				<date from="2019" to="2026">2019-2026</date>
-			</publicationStmt>
-<sourceDesc>
-	<msDesc>
-		<msIdentifier><repository>as per external metadata</repository></msIdentifier>
-		<msContents>
-			<summary>See <bibl><ptr target="bib:ARIE1952-1953"/></bibl> (p. 46): <quote>Seems to record a gift of 2 <foreign>kaḻañcu</foreign>s of gold for burning a lamp in the temple.</quote></summary>
-		</msContents>
-		<physDesc>
-			<handDesc>
-				<p/>
-			</handDesc>
-		</physDesc>
-	</msDesc>
-</sourceDesc>
-		</fileDesc>
-		<encodingDesc>
-         <p>Encoded in TEI/EpiDoc according to the <ref target="https://hal.science/halshs-02888186">DHARMA Encoding Guide for Documentary Editions, version 2</ref></p>
-      </encodingDesc>
-		<revisionDesc>
-			<change who="part:emfr" when="2024-04-16" status="draft">Creation of the file</change>
-		</revisionDesc>
-	</teiHeader>
-	<text xml:space="preserve">
-      <body>
-
-<div type="edition" xml:lang="tam-Latn" rendition="class:tamil maturity:83215">
-         	
-   <p>
-      [text not available]
-   </p>
-	
-</div>
-
-<!--<div type="apparatus">
-      		
-</div>
-      	
-<div type="translation" resp="part:emfr">
-      		
-</div>-->
-      	
-<!--<div type="commentary">      		
-	
-</div>-->
-      	
-<div type="bibliography">
-	
-	<p>Reported in <bibl><ptr target="bib:ARIE1952-1953"/></bibl> (ARIE/1952-1953/B/1952-1953/201) and in <bibl><ptr target="bib:Mahalingam1988_01"/></bibl> (IP 338).</p>
-	<p>ASI transcript and estampage, if any, yet to be consulted.</p>
-	
-	<listBibl type="primary">
-		
-		<bibl n="IP">
-			<ptr target="bib:Mahalingam1988_01"/>
-			<citedRange unit="item">338</citedRange>
-			<citedRange unit="page">737</citedRange>
-		</bibl>
-		
-	</listBibl>
-	
-	<listBibl type="secondary">
-		
-		<bibl>
-			<ptr target="bib:ARIE1952-1953"/>
-			<citedRange unit="page">46</citedRange>
-			<citedRange unit="appendix">B/1952-1953</citedRange>
-			<citedRange unit="item">201</citedRange>
-		</bibl>              
-      
-   </listBibl>
-   
-</div>
-
-      </body>
-  </text>
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Kaḷiñcūr, time of Kampavikramavarman</title>
+                <respStmt>
+                    <resp key="creator">author of digital edition</resp>
+                    <persName ref="part:emfr">
+                        <forename>Emmanuel</forename>
+                        <surname>Francis</surname>
+                    </persName>
+                </respStmt>
+                <funder>European Research Council (ERC), grant agreement no 809994</funder></titleStmt>
+            <publicationStmt>
+                <authority><ref target="https://dharmalekha.info">DHARMA</ref></authority>
+                <pubPlace>Paris, CEIAS</pubPlace>
+                <idno type="filename">DHARMA_INSPallava00338.xml</idno>
+                <availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+                <date from="2019" to="2026">2019-2026</date>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier><repository>as per external metadata</repository></msIdentifier>
+                    <msContents>
+                        <summary></summary>
+                    </msContents>
+                    <physDesc>
+                        <handDesc>
+                            <p/>
+                        </handDesc>
+                    </physDesc>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded in TEI/EpiDoc according to the <ref target="https://hal.science/halshs-02888186">DHARMA Encoding Guide for Documentary Editions, version 2</ref></p>
+        </encodingDesc>
+        <revisionDesc>
+            <change who="part:emfr" when="2024-04-16" status="draft">Creation of the file</change>
+        </revisionDesc>
+    </teiHeader>
+    <text xml:space="preserve">
+        <body>
+            
+            <div type="edition" xml:lang="tam-Latn" rendition="class:tamil maturity:83215">
+                
+                <div type="textpart" n="A"><head>Fragment 1</head>
+                    <ab>
+                        <lb n="A1"/><hi rend="grantha">svasti śrī</hi> <g ref="sym:flourish-taperOut" type="punctuation">.</g>
+                    </ab>
+                    
+                    <p>
+                        kō-vicaiya-kampa-v<supplied reason="lost">i</supplied><hi rend="grantha">kra</hi>mapa<hi rend="grantha">nma</hi>kku <gap reason="lost"/>                
+                        <lb n="A2" break="no"/>ḷūr kaṇattāruḷ putali-c-caṅ<unclear>kara</unclear> <gap reason="lost"/>
+                        <lb n="A3" break="no"/>varkku nan<hi rend="grantha">dā</hi>-viḷakkukku-k kuṭutta <hi rend="check">va</hi>tikkarai Et <gap reason="lost"/>
+                        <lb n="A4" break="no"/>I<unclear reason="eccentric_ductus">ru</unclear> kaḻañcu poṉṉum Ivvāṭṭai-c cittirai<gap reason="lost"/>
+                    </p>
+                </div>
+                
+                <div type="textpart" n="B"><head>Fragment 2</head>
+                    <p>
+                        <lb n="B1"/>
+                    </p>
+                </div>
+                  
+                <div type="textpart" n="C"><head>Fragment 3</head>
+                    <p>
+                        <lb n="C1"/>
+                    </p>
+                </div>
+                  
+                <div type="textpart" n="B"><head>Fragment 4</head>
+                    <p>
+                        <lb n="D1"/>
+                    </p>
+                </div>
+                
+                
+            </div>
+            
+            <div type="apparatus">
+                
+            </div>
+            
+            <div type="translation" resp="part:emfr">
+                
+            </div>
+            
+            <div type="commentary">      		
+                <p><bibl><ptr target="bib:ARIE1952-1953"/></bibl> (p. 46): <quote>Seems to record a gift of 2 <foreign>kaḻañcu</foreign>s of gold for burning a lamp in the temple.</quote></p>
+            </div>
+            
+            <div type="bibliography">
+                
+                <p>Reported in <bibl><ptr target="bib:ARIE1952-1953"/></bibl> (ARIE/1952-1953/B/1952-1953/201) and in <bibl><ptr target="bib:Mahalingam1988_01"/></bibl> (IP 338).</p>
+                <p>This edition by Emmanuel Francis based on the ASI estampage and transcript available on BharatSHRI.</p>
+                
+                <listBibl type="primary">
+                    
+                    <bibl n="IP">
+                        <ptr target="bib:Mahalingam1988_01"/>
+                        <citedRange unit="item">338</citedRange>
+                        <citedRange unit="page">737</citedRange>
+                    </bibl>
+                    
+                </listBibl>
+                
+                <listBibl type="secondary">
+                    
+                    <bibl>
+                        <ptr target="bib:ARIE1952-1953"/>
+                        <citedRange unit="page">46</citedRange>
+                        <citedRange unit="appendix">B/1952-1953</citedRange>
+                        <citedRange unit="item">201</citedRange>
+                    </bibl>              
+                    
+                </listBibl>
+                
+            </div>
+            
+        </body>
+    </text>
 </TEI>
