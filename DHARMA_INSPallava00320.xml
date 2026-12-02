@@ -16,7 +16,7 @@
                         <surname>Francis</surname>
                     </persName>
                 </respStmt>	
-            <funder>European Research Council (ERC), grant agreement no 809994</funder></titleStmt>
+                <funder>European Research Council (ERC), grant agreement no 809994</funder></titleStmt>
             <publicationStmt>
                 <authority><ref target="https://dharmalekha.info">DHARMA</ref></authority>
                 <pubPlace>Paris, CEIAS</pubPlace>
@@ -41,8 +41,8 @@
             </sourceDesc>
         </fileDesc>
         <encodingDesc>
-         <p>Encoded in TEI/EpiDoc according to the <ref target="https://hal.science/halshs-02888186">DHARMA Encoding Guide for Documentary Editions, version 2</ref></p>
-      </encodingDesc>
+            <p>Encoded in TEI/EpiDoc according to the <ref target="https://hal.science/halshs-02888186">DHARMA Encoding Guide for Documentary Editions, version 2</ref></p>
+        </encodingDesc>
         <revisionDesc>
             <change who="part:emfr" when="2024-03-17" status="draft">Creation of the file</change>
         </revisionDesc>
@@ -76,7 +76,7 @@
             <div type="commentary">
                 
                 <p>
-                    <bibl><ptr target="bib:ARIE1908-1909"/></bibl> (p. 77, §18):<note>Text standardised according to DHARMA transliteration scheme.</note>
+                    <bibl><ptr target="bib:ARIE1908-1909"/></bibl> (p. 77, §18):
                     <quote>No. 82 of 1908 which is engraved on a boulder near a natural cavern called
                         Āṇṭār-maṭam at Veṭāl in the North Arcot district, belongs to the fourteenth year of
                         a certain Nanti and mentions a <foreign>paḷḷi</foreign> or
@@ -116,9 +116,7 @@
                     
                     <bibl>
                         <ptr target="bib:ARIE1908-1909"/>
-                        <citedRange unit="page">13, 77 (§18)</citedRange>
-                        <citedRange unit="appendix">B/1908</citedRange>
-                        <citedRange unit="item">82</citedRange>
+                        <citedRange unit="mixed">page 13, appendix B/1908, no. 82; p. 77, §18</citedRange>
                     </bibl>              
                     
                 </listBibl>

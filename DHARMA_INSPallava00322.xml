@@ -65,7 +65,7 @@
             </div>
             
             <div type="commentary">
-                <p>Text not available yet.</p>
+                <p>Text not available.</p>
             </div>
             
             <div type="bibliography">
@@ -84,9 +84,7 @@
                     </bibl>
                     <bibl>
                         <ptr target="bib:ARIE1938-1939"/>
-                        <citedRange unit="page">38, 91 (§ 59)</citedRange>
-                        <citedRange unit="appendix">B/1938-1939</citedRange>
-                        <citedRange unit="item">277</citedRange>
+                        <citedRange unit="mixed">Appendix B/1938-1939, p. 38, no. 277; p. 91, § 59</citedRange>
                     </bibl>              
                     
                 </listBibl>

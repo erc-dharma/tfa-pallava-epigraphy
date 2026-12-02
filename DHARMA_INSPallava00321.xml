@@ -110,16 +110,12 @@
                     
                     <bibl>
                         <ptr target="bib:ARIE1886-1887"/>
-                        <citedRange unit="page">6</citedRange>
-                        <citedRange unit="appendix">II/1886-1887</citedRange>
-                        <citedRange unit="item">55</citedRange>
+                        <citedRange unit="mixed">page 6, appendix II/1886-1887, no. 55</citedRange>
                     </bibl>    
                     
                     <bibl>
                         <ptr target="bib:ARIE1939-1943"/>
-                        <citedRange unit="page">55</citedRange>
-                        <citedRange unit="appendix">B/1939-1940</citedRange>
-                        <citedRange unit="item">207</citedRange>
+                        <citedRange unit="mixed">page 55, appendix B/1939-1940, no. 207</citedRange>
                     </bibl>              
                     
                 </listBibl>
