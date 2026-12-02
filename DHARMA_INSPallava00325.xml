@@ -5,111 +5,125 @@
 <?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="eng">
-	<teiHeader>
-		<fileDesc>
-			<titleStmt>
-				<title>Maṇalūrpēṭ, time of Nandivikramavarman, year 5</title>
-			    <respStmt>
-			        <resp key="creator">author of digital edition</resp>
-			        <persName ref="part:emfr">
-			            <forename>Emmanuel</forename>
-			            <surname>Francis</surname>
-			        </persName>
-			    </respStmt>
-			<funder>European Research Council (ERC), grant agreement no 809994</funder></titleStmt>
-			<publicationStmt>
-				<authority><ref target="https://dharmalekha.info">DHARMA</ref></authority>
-				<pubPlace>Paris, CEIAS</pubPlace>
-				<idno type="filename">DHARMA_INSPallava00325.xml</idno>
-				<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
-				<date from="2019" to="2026">2019-2026</date>
-			</publicationStmt>
-			<sourceDesc>
-				<msDesc>
-					<msIdentifier><repository>as per external metadata</repository></msIdentifier>
-					<msContents>
-						<summary>See <bibl>
-								<ptr target="bib:ARIE1937-1938"/>
-							</bibl> (p. 53): <quote>Fragment. Registers gift of a village for offerings and lamp, by Mahādēvaṭikaḷ<!--EF check orginal spelling-->, the daughter of Vāṇakōvaraiyar Siddhavaṭavaṉār<!--EF check orginal spelling--> (with the permission of her elder brother) . . . . . . yar Vayirimēkaṉār. Another fragment in the same place dated in the 7th year, probably of the same king, registers gift of gold for offerings to the god by Pullāli Cāttaṉ.</quote></summary>
-					</msContents>
-					<physDesc>
-						<handDesc>
-							<p/>
-						</handDesc>
-					</physDesc>
-				</msDesc>
-			</sourceDesc>
-		</fileDesc>
-		<encodingDesc>
-         <p>Encoded in TEI/EpiDoc according to the <ref target="https://hal.science/halshs-02888186">DHARMA Encoding Guide for Documentary Editions, version 2</ref></p>
-      </encodingDesc>
-		<revisionDesc>
-			<change who="part:emfr" when="2024-03-17" status="draft">Creation of the file</change>
-		</revisionDesc>
-	</teiHeader>
-	<text xml:space="preserve">
-      <body>
-
-<div type="edition" xml:lang="tam-Latn" rendition="class:tamil maturity:83215">
-         	
-   <p>
-      [text not available]
-   </p>
-	
-</div>
-
-<!--<div type="apparatus">
-      		
-</div>-->
-      	
-<!--<div type="translation" resp="part:emfr">
-      		
-</div>-->
-      	
-<div type="commentary">
-      	<p>
-		See <bibl><ptr target="bib:ARIE1937-1938"/></bibl> (p. 87, §23) notes:<note>Text standardised according to DHARMA transliteration scheme.</note>
-		<quote>No. 469 which is an incomplete record dated in the 5th year of Nandivarman, consists of detached
-			stones, and from it it is inferred that a certam Vayiramēkaṉār was the son of
-			Vāṇakōvaraiyar Siddhavaṭaṉār<!--EF check orginal spelling--> and was ruling in the locality and that at the
-			request of his younger sister Mahādevaṭikaḷ<!--EF check orginal spelling-->, an endowment was made to the
-			temple at Maṇaḷūr. In two inscriptions at Tiruvoṟṟiyūr (Nos. 158 and 161 of 1912)
-			a certain Vayiramēkaṉ <hi rend="italic">alias</hi> Vāṇakōvaraiyaṉ, the son of Perunaṅkai or Cami Akkaṉ<!--EF check orginal spelling-->
-			is mentioned in the reign of the Pallava king Aparājita, and since in the present
-			inscription a Vāṇakōvaraiyaṉ Vayiramēkaṉ is stated to be the son of Siddhavaṭavaṉ<!--EF check orginal spelling-->
-			he may be different from the former.</quote>
-	</p>	
-      	</div>
-      	
-<div type="bibliography">
-
-	<p>Reported in <bibl><ptr target="bib:ARIE1937-1938"/></bibl> (ARIE/1937-1938/B/1937-1938/469).</p>
-	<p>Recorder in <bibl><ptr target="bib:Mahalingam1988_01"/></bibl> (IP 325).</p>
-	<p>ASI transcript and estampage, if any, yet to be consulted.</p>
-   
-   <listBibl type="primary">
-      
-      <bibl n="IP">
-         <ptr target="bib:Mahalingam1988_01"/>
-         <citedRange unit="item">325</citedRange>
-         <citedRange unit="page">724</citedRange>
-      </bibl>
-      
-   </listBibl>
-   
-   <listBibl type="secondary">     
-      
-      <bibl>
-         <ptr target="bib:ARIE1937-1938"/>
-         <citedRange unit="page">53, 86-87 (§23)</citedRange>
-         <citedRange unit="appendix">B/1937-1938</citedRange>
-         <citedRange unit="item">469</citedRange>
-      </bibl>              
-      
-   </listBibl>
-   
-</div>
-
-      </body>
-  </text>
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Maṇalūrpēṭ, time of Nandivikramavarman, year 5</title>
+                <respStmt>
+                    <resp key="creator">author of digital edition</resp>
+                    <persName ref="part:emfr">
+                        <forename>Emmanuel</forename>
+                        <surname>Francis</surname>
+                    </persName>
+                </respStmt>
+                <funder>European Research Council (ERC), grant agreement no 809994</funder></titleStmt>
+            <publicationStmt>
+                <authority><ref target="https://dharmalekha.info">DHARMA</ref></authority>
+                <pubPlace>Paris, CEIAS</pubPlace>
+                <idno type="filename">DHARMA_INSPallava00325.xml</idno>
+                <availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+                <date from="2019" to="2026">2019-2026</date>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier><repository>as per external metadata</repository></msIdentifier>
+                    <msContents>
+                        <summary></summary>
+                    </msContents>
+                    <physDesc>
+                        <handDesc>
+                            <p/>
+                        </handDesc>
+                    </physDesc>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded in TEI/EpiDoc according to the <ref target="https://hal.science/halshs-02888186">DHARMA Encoding Guide for Documentary Editions, version 2</ref></p>
+        </encodingDesc>
+        <revisionDesc>
+            <change who="part:emfr" when="2024-03-17" status="draft">Creation of the file</change>
+        </revisionDesc>
+    </teiHeader>
+    <text xml:space="preserve">
+        <body>
+            
+            <div type="edition" xml:lang="tam-Latn" rendition="class:tamil maturity:83215">
+                
+                <p>
+                   <lb n="1"/><hi rend="check"><g ref="sym:gomutraInitial">.</g></hi>
+                    vicaiya-nanti-vikkiramaparu <gap reason="lost" quantity="4" unit="character"/> āṇṭu Aiñc-āvatu
+                </p>
+                <p>
+                    vāṇākōppāṭi-p peṇṇai vaṭakarai maṇalū <gap reason="lost"/>
+                    <lb n="2" break="no"/>rattu <hi rend="grantha">mahāde</hi>varkku <hi rend="check">I</hi>vāṇakōvaraiyār cittavaṭavaṉār makaḷā<supplied reason="omitted">r</supplied>  <hi rend="grantha">mahāde</hi>vaṭikaḷ tamaiyaṉā <gap reason="lost"/>
+                    <lb n="3" break="no"/>yar vayira<unclear>mēḵaṉar</unclear><hi rend="check"><unclear>ai</unclear></hi> In<unclear>n</unclear>āṭṭu vaṭa-karai-c cā<unclear>ḷa</unclear>pūṇti <hi rend="grantha">de</hi>va<hi rend="grantha">dā</hi>nañ ceyvēṉ Eṉṟu vēṇṭi-k <gap reason="lost"/>
+                    <lb n="4" break="no"/>patu nittam Oru tiruvamirtu nantā-viḷakk' oṉṟum n<choice><orig>i</orig><reg>ī</reg></choice>kki mikkatu koṇṭu paṅkiṉiyatu 
+                </p>
+                
+            </div>
+            
+            <!--<div type="apparatus">
+                
+                </div>-->
+            
+            <!--<div type="translation" resp="part:emfr">
+                
+                </div>-->
+            
+            <div type="commentary">
+                <p><bibl>
+                            <ptr target="bib:ARIE1937-1938"/>
+                        </bibl> (p. 53): <quote>Fragment. Registers gift of a village for offerings and lamp, by Mahādevaṭikaḷ, the daughter of Vāṇakōvaraiyar Cittavaṭavaṉār (with the permission of her elder brother) . . . . . . yar Vayirimēkaṉār. Another fragment in the same place dated in the 7th year, probably of the same king, registers gift of gold for offerings to the god by Pullāli Cāttaṉ.</quote></p>
+                <p>
+                    <bibl><ptr target="bib:ARIE1937-1938"/></bibl> (p. 87, §23) notes:
+                    <quote>No. 469 which is an incomplete record dated in the 5th year of Nandivarman, consists of detached
+                        stones, and from it it is inferred that a certam Vayiramēkaṉār was the son of
+                        Vāṇakōvaraiyar Cittavaṭavaṉār and was ruling in the locality and that at the
+                        request of his younger sister Mahādevaṭikaḷ, an endowment was made to the
+                        temple at Maṇaḷūr. In two inscriptions at Tiruvoṟṟiyūr (Nos. 158 and 161 of 1912)
+                        a certain Vayiramēkaṉ <hi rend="italic">alias</hi> Vāṇakōvaraiyaṉ, the son of Perunaṅkai or Cāmi Akkaṉ
+                        is mentioned in the reign of the Pallava king Aparājita, and since in the present
+                        inscription a Vāṇakōvaraiyaṉ Vayiramēkaṉ is stated to be the son of Cittavaṭavaṉ
+                        he may be different from the former.</quote>
+                </p>	
+                
+                <p>On another stone, in the same tier:
+                    <foreign><lb n="1"/><gap reason="lost"/> Ēḻ-āvatu <gap reason="lost"/>
+                    <lb n="2"/><gap reason="lost"/> ppāṭi-p pullālic cāttaṉ kāriya
+                    <lb n="3"/><gap reason="lost"/> ru Amirtiṉukku vaitta poṉ patiṉ Ai<choice><orig>ñ</orig><reg>ṅ</reg></choice>-kaḻancu</foreign>
+                </p>
+            </div>
+            
+            <div type="bibliography">
+                
+                <p>Reported in <bibl><ptr target="bib:ARIE1937-1938"/></bibl> (ARIE/1937-1938/B/1937-1938/469).</p>
+                <p>Recorded in <bibl><ptr target="bib:Mahalingam1988_01"/></bibl> (IP 325).</p>
+                <p>This edition by Emmanuel Francis based on the ASI transcript available on BharatSHRI.</p>
+                
+                <listBibl type="primary">
+                    
+                    <bibl n="IP">
+                        <ptr target="bib:Mahalingam1988_01"/>
+                        <citedRange unit="item">325</citedRange>
+                        <citedRange unit="page">724</citedRange>
+                    </bibl>
+                    
+                </listBibl>
+                
+                <listBibl type="secondary">     
+                    
+                    <bibl>
+                        <ptr target="bib:ARIE1937-1938"/>
+                        <citedRange unit="page">53, 86-87 (§23)</citedRange>
+                        <citedRange unit="appendix">B/1937-1938</citedRange>
+                        <citedRange unit="item">469</citedRange>
+                    </bibl>              
+                    
+                </listBibl>
+                
+            </div>
+            
+        </body>
+    </text>
 </TEI>

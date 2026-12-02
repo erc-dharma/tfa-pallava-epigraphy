@@ -92,7 +92,7 @@
                 
                 <p>Reported in <bibl><ptr target="bib:ARIE1956-1957"/></bibl> (ARIE/1956-1957/B/1956-1957/131).</p>
                 <p>Summary in <bibl><ptr target="bib:Mahalingam1988_01"/></bibl> (IP 323). Edited in <bibl><ptr target="bib:Civanantam2018_01"/></bibl>, with visual documentation (p. 299).</p>
-                <p>This revised edition by Emmanuel Francis, based on autopsy and photos (2019, by Emmanuel Francis).</p>
+                <p>This revised edition by Emmanuel Francis, based on autopsy and photos (2019, by Emmanuel Francis). See also the ASI estampage available on BharatSHRI.</p>
                 
                 <listBibl type="primary">
                     
@@ -113,9 +113,7 @@
                     
                     <bibl n="ARIE">
                         <ptr target="bib:ARIE1956-1957"/>
-                        <citedRange unit="page">54</citedRange>
-                        <citedRange unit="appendix">B/1956-1957</citedRange>
-                        <citedRange unit="item">131</citedRange>
+                        <citedRange unit="mixed">Pages 54, appendix B/1956-1957, no. 131</citedRange>
                     </bibl>
                     <bibl>
                         <ptr target="bib:Srinivasan1964_01"/>
