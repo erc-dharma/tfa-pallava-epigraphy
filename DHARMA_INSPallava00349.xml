@@ -51,21 +51,24 @@
             <div type="edition" xml:lang="tam-Latn" rendition="class:tamil maturity:83215">
                 
                 <p>
-                    <gap reason="ellipsis"/>                        
+                    <lb n="1"/>kō-vic<choice><orig>e</orig><reg>ai</reg></choice>ya-nara<unclear>ci</unclear> <gap reason="lost"/>
+                    <lb n="2"/>yārku yāṇṭu I <gap reason="lost"/>
+                    <lb n="3"/>kati <unclear>Ara</unclear> caṟkku <gap reason="lost"/>
+                    <lb n="4"/>mai <gap reason="lost"/>
+                    <lb n="5"/>ṇiyan <gap reason="lost"/>
                 </p>
                 
             </div>
             
-            <!--<div type="apparatus">
+            <div type="apparatus">
                 
                 </div>
                 
                 <div type="translation" resp="part:emfr">
                 
-                </div>-->
+                </div>
             
-            <div type="commentary"> 		
-                <p>Text not available yet.</p>
+            <div type="commentary"> 	
                 <p>See <bibl><ptr target="bib:ARIE1943-1945"/></bibl> (p. 56): <quote>At Chinnanāgapūṭi, Chittoor District, was found a record (No. 133 of 1943-44)
                     of Kō-Vijaya-Narasi[ṁhavarman] incised
                     in Tamil characters of the 9th century A.D.
@@ -81,7 +84,7 @@
             <div type="bibliography">
                 
                 <p>Reported in <bibl><ptr target="bib:ARIE1943-1945"/></bibl> (ARIE/1943-1945/B/1943-1944/133) and in <bibl><ptr target="bib:Mahalingam1988_01"/></bibl> (IP 349).</p>
-                <p>ASI transcript and estampage, if any, yet to be consulted.</p>
+                <p>This edition by Emmanuel Francis, based on the ASI transcript available on BharatSHRI.</p>
                 
                 <listBibl type="primary">
                     
@@ -97,9 +100,7 @@
                     
                     <bibl>
                         <ptr target="bib:ARIE1943-1945"/>
-                        <citedRange unit="page">23, 56 (§5)</citedRange>
-                        <citedRange unit="appendix">B/1943-1944</citedRange>
-                        <citedRange unit="item">133</citedRange>
+                        <citedRange unit="mixed">Page 23, appendix B/1943-1944, no. 133; p. 56, § 5</citedRange>
                     </bibl>              
                     
                 </listBibl>

@@ -5,97 +5,112 @@
 <?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="eng">
-	<teiHeader>
-		<fileDesc>
-			<titleStmt>
-				<title>Kaḷāmpākkam, time of Vayirameghavarman, year 3</title>
-			    <respStmt>
-			        <resp key="creator">author of digital edition</resp>
-			        <persName ref="part:emfr">
-			            <forename>Emmanuel</forename>
-			            <surname>Francis</surname>
-			        </persName>
-			    </respStmt>
-			<funder>European Research Council (ERC), grant agreement no 809994</funder></titleStmt>
-			<publicationStmt>
-				<authority><ref target="https://dharmalekha.info">DHARMA</ref></authority>
-				<pubPlace>Paris, CEIAS</pubPlace>
-				<idno type="filename">DHARMA_INSPallava00350.xml</idno>
-				<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
-				<date from="2019" to="2026">2019-2026</date>
-			</publicationStmt>
-<sourceDesc>
-	<msDesc>
-		<msIdentifier><repository>as per external metadata</repository></msIdentifier>
-		<msContents>
-			<summary>See <bibl><ptr target="bib:ARIE1943-1945"/></bibl> (p. 26): <quote>Incomplete. Records gift of sheep for a lamp in the temple of Kaḷantai Nakkar by Paṅkāri Nanti Kuppaṭikaḷ of Kiḷāmpākkam which was a Cālaipuṟam in Takkōlam. It is stated at the end that the shepherds to whom the sheep were entrusted had died and that these were given to other shepherds.</quote></summary>
-		</msContents>
-		<physDesc>
-			<handDesc>
-				<p/>
-			</handDesc>
-		</physDesc>
-	</msDesc>
-</sourceDesc>
-		</fileDesc>
-		<encodingDesc>
-         <p>Encoded in TEI/EpiDoc according to the <ref target="https://hal.science/halshs-02888186">DHARMA Encoding Guide for Documentary Editions, version 2</ref></p>
-      </encodingDesc>
-		<revisionDesc>
-			<change who="part:emfr" when="2024-04-18" status="draft">Creation of the file</change>
-		</revisionDesc>
-	</teiHeader>
-	<text xml:space="preserve">
-      <body>
-
-<div type="edition" xml:lang="tam-Latn" rendition="class:tamil maturity:83215">
-         	
-   <p>
-      [text not available]
-   </p>
-	
-</div>
-
-<!--<div type="apparatus">
-      		
-</div>
-      	
-<div type="translation" resp="part:emfr">
-      		
-</div>-->
-      	
-<div type="commentary"> 		
-	<p>See <bibl><ptr target="bib:ARIE1943-1945"/></bibl> (p. 56): <quote>Vayirameghavarman, another later Pallava chief whose position in the genealogy is not known, is represented by a record (No. 178 of 1943-44), also from Kaḷāmpākkam, dated in his third year. Kaḷāmpākkam is shortened into Kaḷantai in this record which registers a donation made by a resident of the village who was called Paṅkāri Nantikuppaṭikaḷ for maintaining lamps before god Śiva.</quote></p>
-</div>
-      	
-<div type="bibliography">
-	
-	<p>Reported in <bibl><ptr target="bib:ARIE1943-1945"/></bibl> (ARIE/1943-1945/B/1943-1944/178) and in <bibl><ptr target="bib:Mahalingam1988_01"/></bibl> (IP 350).</p>
-	<p>ASI transcript and estampage, if any, yet to be consulted.</p>
-	
-	<listBibl type="primary">
-		
-		<bibl n="IP">
-			<ptr target="bib:Mahalingam1988_01"/>
-			<citedRange unit="item">350</citedRange>
-			<citedRange unit="page">749</citedRange>
-		</bibl>
-		
-	</listBibl>
-	
-	<listBibl type="secondary">
-		
-		<bibl>
-			<ptr target="bib:ARIE1943-1945"/>
-			<citedRange unit="page">26, 56 (§4)</citedRange>
-			<citedRange unit="appendix">B/1943-1945</citedRange>
-			<citedRange unit="item">178</citedRange>
-		</bibl>         
-		
-   </listBibl>
-   
-</div>
-
-      </body>
-  </text>
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Kaḷāmpākkam, time of Vayirameghavarman, year 3</title>
+                <respStmt>
+                    <resp key="creator">author of digital edition</resp>
+                    <persName ref="part:emfr">
+                        <forename>Emmanuel</forename>
+                        <surname>Francis</surname>
+                    </persName>
+                </respStmt>
+                <funder>European Research Council (ERC), grant agreement no 809994</funder></titleStmt>
+            <publicationStmt>
+                <authority><ref target="https://dharmalekha.info">DHARMA</ref></authority>
+                <pubPlace>Paris, CEIAS</pubPlace>
+                <idno type="filename">DHARMA_INSPallava00350.xml</idno>
+                <availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+                <date from="2019" to="2026">2019-2026</date>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier><repository>as per external metadata</repository></msIdentifier>
+                    <msContents>
+                        <summary></summary>
+                    </msContents>
+                    <physDesc>
+                        <handDesc>
+                            <p/>
+                        </handDesc>
+                    </physDesc>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded in TEI/EpiDoc according to the <ref target="https://hal.science/halshs-02888186">DHARMA Encoding Guide for Documentary Editions, version 2</ref></p>
+        </encodingDesc>
+        <revisionDesc>
+            <change who="part:emfr" when="2024-04-18" status="draft">Creation of the file</change>
+        </revisionDesc>
+    </teiHeader>
+    <text xml:space="preserve">
+        <body>
+            
+            <div type="edition" xml:lang="tam-Latn" rendition="class:tamil maturity:83215">
+                
+                <ab>
+                    <milestone n="A" unit="face" type="pagelike"/><label>1st side</label>
+                    <lb n="1"/><hi rend="grantha">svasti śrī</hi>
+                </ab>
+                
+                <p>
+                    
+                    <lb n="2"/>ḵō-śrī-vayiramēka<surplus>mēka</surplus>
+                    <lb n="3" break="no"/>-paṉmakki yāṇṭu mūṉṟ-ā
+                    <lb n="4" break="no"/>vatu
+                </p>
+                
+                <p>
+                    maṇaiyiṟkōṭṭa<supplied reason="omitted">t</supplied>tu
+                    <lb n="5"/>pācali-nāṭṭu ...
+                    
+                    <milestone n="B" unit="face" type="pagelike"/><label>1st side</label>
+                    <lb n="20"/>...
+                </p>
+                
+            </div>
+            
+            <div type="apparatus">
+                
+            </div>
+            
+            <div type="translation" resp="part:emfr">
+                
+            </div>
+            
+            <div type="commentary"> 		
+                <p><bibl><ptr target="bib:ARIE1943-1945"/></bibl> (p. 26): <quote>Incomplete. Records gift of sheep for a lamp in the temple of Kaḷantai Nakkar by Paṅkāri Nanti Kuppaṭikaḷ of Kiḷāmpākkam which was a Cālaipuṟam in Takkōlam. It is stated at the end that the shepherds to whom the sheep were entrusted had died and that these were given to other shepherds.</quote></p>
+                <p><bibl><ptr target="bib:ARIE1943-1945"/></bibl> (p. 56): <quote>Vayirameghavarman, another later Pallava chief whose position in the genealogy is not known, is represented by a record (No. 178 of 1943-44), also from Kaḷāmpākkam, dated in his third year. Kaḷāmpākkam is shortened into Kaḷantai in this record which registers a donation made by a resident of the village who was called Paṅkāri Nantikuppaṭikaḷ for maintaining lamps before god Śiva.</quote></p>
+            </div>
+            
+            <div type="bibliography">
+                
+                <p>Reported in <bibl><ptr target="bib:ARIE1943-1945"/></bibl> (ARIE/1943-1945/B/1943-1944/178) and in <bibl><ptr target="bib:Mahalingam1988_01"/></bibl> (IP 350).</p>
+                <p>This edition by Emmanuel Francis, based on the ASI transcript available on BharatSHRI.</p>
+                
+                <listBibl type="primary">
+                    
+                    <bibl n="IP">
+                        <ptr target="bib:Mahalingam1988_01"/>
+                        <citedRange unit="item">350</citedRange>
+                        <citedRange unit="page">749</citedRange>
+                    </bibl>
+                    
+                </listBibl>
+                
+                <listBibl type="secondary">
+                    
+                    <bibl>
+                        <ptr target="bib:ARIE1943-1945"/>
+                        <citedRange unit="mixed">Page 26, appendix B/1943-1945, no. 178; p. 56, § 4</citedRange>
+                    </bibl>         
+                    
+                </listBibl>
+                
+            </div>
+            
+        </body>
+    </text>
 </TEI>

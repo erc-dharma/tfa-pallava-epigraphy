@@ -61,7 +61,7 @@
                     kuṉṟavattaṉa-kōṭṭattu Illatūr-nāṭṭu neṉma <gap reason="lost"/>
                     <lb n="2"/>nāṭṭu ciṅkapurattil cāttantai <hi rend="grantha">śuddhama</hi>llaṉ-ākiya Aṇuttira-pallavaraiyaṉ-ēṉ Iv-ūr tiru <seg type="aksara"><seg type="component" subtype="body"><gap reason="lost" quantity="1" unit="component"/></seg>e</seg> <gap reason="lost"/>
                     <lb n="3"/><hi rend="grantha">de</hi>vaṟkum Iraṇṭu <hi rend="grantha">śrī</hi>-kōyilukkum <hi rend="grantha">trisandhi</hi> mukkālum vaḻuvāmai <hi rend="grantha">śrī-bali</hi>-k koṭṭuvat' āka vi <gap reason="lost"/>
-                    <lb n="4"/>ṭu vaitta <hi rend="grantha">bhūmi</hi> pu<hi rend="check">ḷi</hi>yoṭṭai maṭai niṉṟum teṟku nōkki poṉ vaḻiyiṉ kiḻakku Āyiratt' aiññūṟu kuḻi <gap reason="lost"/>
+                    <lb n="4"/>ṭu vaitta <hi rend="grantha">bhūmi</hi> pu<hi rend="check">ḷi</hi>yōṭṭai maṭai niṉṟum teṟku nōkki poṉ vaḻiyiṉ kiḻakku Āyiratt' ai<choice><orig>ñ-ñ</orig><reg>n-n</reg></choice>ūṟu kuḻi <gap reason="lost"/>
                 </p>
                 
             </div>
@@ -83,7 +83,7 @@
             <div type="bibliography">
                 
                 <p>Reported in <bibl><ptr target="bib:ARIE1934-1935"/></bibl> (ARIE/1939-1943/B/1941-1942/154) and in <bibl><ptr target="bib:Mahalingam1988_01"/></bibl> (IP 347).</p>
-                <p>This edition by Emmanuel Francis, based on the ASI estampage available on BharatSHRI.</p>
+                <p>This edition by Emmanuel Francis, based on the ASI transcript available on BharatSHRI.</p>
                 
                 <listBibl type="primary">
                     
@@ -99,9 +99,7 @@
                     
                     <bibl>
                         <ptr target="bib:ARIE1934-1935"/>
-                        <citedRange unit="page">174, 230 (§8)</citedRange>
-                        <citedRange unit="appendix">B/1941-1942</citedRange>
-                        <citedRange unit="item">154</citedRange>
+                        <citedRange unit="mixed">Page 174, appendix B/1941-1942, no. 154; p. 230, § 8</citedRange>
                     </bibl>              
                     
                 </listBibl>
