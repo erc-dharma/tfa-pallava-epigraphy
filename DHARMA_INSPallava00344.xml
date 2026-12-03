@@ -5,102 +5,107 @@
 <?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="eng">
-	<teiHeader>
-		<fileDesc>
-			<titleStmt>
-				<title>Tiruvoṟṟiyūr, Valmīkanātha, time of Aparājitavarman, year 5</title>
-			    <respStmt>
-			        <resp key="creator">author of digital edition</resp>
-			        <persName ref="part:emfr">
-			            <forename>Emmanuel</forename>
-			            <surname>Francis</surname>
-			        </persName>
-			    </respStmt>
-			<funder>European Research Council (ERC), grant agreement no 809994</funder></titleStmt>
-			<publicationStmt>
-				<authority><ref target="https://dharmalekha.info">DHARMA</ref></authority>
-				<pubPlace>Paris, CEIAS</pubPlace>
-				<idno type="filename">DHARMA_INSPallava00344.xml</idno>
-				<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
-				<date from="2019" to="2026">2019-2026</date>
-			</publicationStmt>
-<sourceDesc>
-	<msDesc>
-		<msIdentifier><repository>as per external metadata</repository></msIdentifier>
-		<msContents>
-			<summary>See <bibl><ptr target="bib:ARIE1937-1938"/></bibl> (p. 24): <quote>Damaged. Registers a gift of gold by a certain Kuṭṭiyāḷi Brahmādhirājaṉ for burning a lamp in the temple.</quote></summary>
-		</msContents>
-		<physDesc>
-			<handDesc>
-				<p/>
-			</handDesc>
-		</physDesc>
-	</msDesc>
-</sourceDesc>
-		</fileDesc>
-		<encodingDesc>
-         <p>Encoded in TEI/EpiDoc according to the <ref target="https://hal.science/halshs-02888186">DHARMA Encoding Guide for Documentary Editions, version 2</ref></p>
-      </encodingDesc>
-		<revisionDesc>
-			<change who="part:emfr" when="2024-04-21" status="draft">Creation of the file</change>
-		</revisionDesc>
-	</teiHeader>
-	<text xml:space="preserve">
-      <body>
-
-<div type="edition" xml:lang="tam-Latn" rendition="class:tamil maturity:83215">
-         	
-   <p>
-      [text not available]
-   </p>
-	
-</div>
-
-<!--<div type="apparatus">
-      		
-</div>
-      	
-<div type="translation" resp="part:emfr">
-      		
-</div>-->
-      	
-<div type="commentary"> 		
-	<p>See <bibl><ptr target="bib:ARIE1937-1938"/></bibl> (p. 87): <quote>The last Pallava king Aparājita is represented by a single inscription
-				(No. 165) from Tiruvoṟṟiyūr. It is dated in his 5th year and registers a gift of 30
-				<foreign>kaḻañcu</foreign>s of gold by Kuṭṭiyāḷi Brahmādhirājaṉ 
-				of Tirukkaṭavūr-nāṭu in Muṭṭukkūr-nāṭu,
-				for a perpetual lamp to the god Mahādeva at Tiruvoṟṟiyūr. It is stated
-				that the endowed amount was deposited with the <foreign>sabhā</foreign> of Maṇali, bearing interest at the rate of 3 <foreign>mañcāṭi</foreign>s per <foreign>kaḻañcu</foreign> per month, which works out at 15 per cent per annum.</quote></p>
-</div>
-      	
-<div type="bibliography">
-	
-	<p>Reported in <bibl><ptr target="bib:ARIE1937-1938"/></bibl> (ARIE/1937-1938/B/1937-1938/165) and in <bibl><ptr target="bib:Mahalingam1988_01"/></bibl> (IP 344).</p>
-	<p>ASI transcript and estampage, if any, yet to be consulted.</p>
-	
-	<listBibl type="primary">
-		
-		<bibl n="IP">
-			<ptr target="bib:Mahalingam1988_01"/>
-			<citedRange unit="item">344</citedRange>
-			<citedRange unit="page">743</citedRange>
-		</bibl>
-		
-	</listBibl>
-	
-	<listBibl type="secondary">
-		
-		<bibl>
-			<ptr target="bib:ARIE1937-1938"/>
-			<citedRange unit="page">24, 87 (§25)</citedRange>
-			<citedRange unit="appendix">B/1937-1938</citedRange>
-			<citedRange unit="item">165</citedRange>
-		</bibl>         
-		
-   </listBibl>
-   
-</div>
-
-      </body>
-  </text>
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Tiruvoṟṟiyūr, Valmīkanātha, time of Aparājitavarman, year 5</title>
+                <respStmt>
+                    <resp key="creator">author of digital edition</resp>
+                    <persName ref="part:emfr">
+                        <forename>Emmanuel</forename>
+                        <surname>Francis</surname>
+                    </persName>
+                </respStmt>
+                <funder>European Research Council (ERC), grant agreement no 809994</funder></titleStmt>
+            <publicationStmt>
+                <authority><ref target="https://dharmalekha.info">DHARMA</ref></authority>
+                <pubPlace>Paris, CEIAS</pubPlace>
+                <idno type="filename">DHARMA_INSPallava00344.xml</idno>
+                <availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+                <date from="2019" to="2026">2019-2026</date>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier><repository>as per external metadata</repository></msIdentifier>
+                    <msContents>
+                        <summary></summary>
+                    </msContents>
+                    <physDesc>
+                        <handDesc>
+                            <p/>
+                        </handDesc>
+                    </physDesc>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded in TEI/EpiDoc according to the <ref target="https://hal.science/halshs-02888186">DHARMA Encoding Guide for Documentary Editions, version 2</ref></p>
+        </encodingDesc>
+        <revisionDesc>
+            <change who="part:emfr" when="2024-04-21" status="draft">Creation of the file</change>
+        </revisionDesc>
+    </teiHeader>
+    <text xml:space="preserve">
+        <body>
+            
+            <div type="edition" xml:lang="tam-Latn" rendition="class:tamil maturity:83215">
+                
+                <ab>
+                        <lb n="1"/><hi rend="grantha">svasti śrī</hi> <g ref="sym:flourish-taperOut" type="punctuation">.</g>
+                    </ab>
+                    
+                    <p>
+                        kō-vicaiya-A<hi rend="grantha">parā</hi>
+                        <lb n="2"/>...                             
+                    </p>
+                
+            </div>
+            
+            <div type="apparatus">
+                
+            </div>
+            
+            <div type="translation" resp="part:emfr">
+                
+            </div>
+            
+            <div type="commentary"> 		
+                <p><bibl><ptr target="bib:ARIE1937-1938"/></bibl> (p. 24): <quote>Damaged. Registers a gift of gold by a certain Kuṭṭiyāḷi Brahmādhirājaṉ for burning a lamp in the temple.</quote></p>
+                <p><bibl><ptr target="bib:ARIE1937-1938"/></bibl> (p. 87):
+                    <quote>The last Pallava king Aparājita is represented by a single inscription
+                        (No. 165) from Tiruvoṟṟiyūr. It is dated in his 5th year and registers a gift of 30
+                        <foreign>kaḻañcu</foreign>s of gold by Kuṭṭiyāḷi Brahmādhirājaṉ 
+                        of Tirukkaṭavūr-nāṭu in Muṭṭukkūr-nāṭu,
+                        for a perpetual lamp to the god Mahādeva at Tiruvoṟṟiyūr. It is stated
+                        that the endowed amount was deposited with the <foreign>sabhā</foreign> of Maṇali, bearing interest at the rate of 3 <foreign>mañcāṭi</foreign>s per <foreign>kaḻañcu</foreign> per month, which works out at 15 per cent per annum.</quote></p>
+            </div>
+            
+            <div type="bibliography">
+                
+                <p>Reported in <bibl><ptr target="bib:ARIE1937-1938"/></bibl> (ARIE/1937-1938/B/1937-1938/165) and in <bibl><ptr target="bib:Mahalingam1988_01"/></bibl> (IP 344).</p>
+                <p>ASI transcript and estampage, if any, yet to be consulted.</p>
+                
+                <listBibl type="primary">
+                    
+                    <bibl n="IP">
+                        <ptr target="bib:Mahalingam1988_01"/>
+                        <citedRange unit="item">344</citedRange>
+                        <citedRange unit="page">743</citedRange>
+                    </bibl>
+                    
+                </listBibl>
+                
+                <listBibl type="secondary">
+                    
+                    <bibl>
+                        <ptr target="bib:ARIE1937-1938"/>
+                        <citedRange unit="page">Page 24, appendix B/1937-1938, no. 165; p. 87, § 25</citedRange>
+                    </bibl>         
+                    
+                </listBibl>
+                
+            </div>
+            
+        </body>
+    </text>
 </TEI>
