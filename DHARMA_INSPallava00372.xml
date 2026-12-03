@@ -28,11 +28,7 @@
                 <msDesc>
                     <msIdentifier><repository>as per external metadata</repository></msIdentifier>
                     <msContents>
-                        <summary>See <bibl><ptr target="bib:ARIE1943-1945"/></bibl> (p. 40): <quote>In characters of about the 9th century A.D. Beginning and ends of lines built in. Seems to state that the temple of Vaikuṇṭanāthar was constructed by a Brāhmaṇa lady named Kumariccāṉi.</quote> See <bibl><ptr target="bib:Nagaswamy1970_02"/></bibl> (p. 28): <quote>An inscription in the 8-9th century Tamil characters recording 
-                            the construction of a Viṣṇu temple called Śrī kōil Śrī Vaikuṇṭatēvar by a
-                            Brahmin lady Kumāriccāṇi, the wife of a certain Dharman, is found on
-                            a slab built into the ceiling of the <foreign>ardhamaṇḍapa</foreign> of Kariyamāṇikka
-                            Vaikuṇṭa Varadarājar temple.</quote></summary>
+                        <summary></summary>
                     </msContents>
                     <physDesc>
                         <handDesc>
@@ -55,27 +51,33 @@
             <div type="edition" xml:lang="tam-Latn" rendition="class:tamil maturity:83215">
                 
                 <p>
-                    [text not available]
+                    <lb n="1"/><gap reason="lost"/> <gap reason="illegible" quantity="3" unit="character" precision="low"/> <hi rend="grantha"><reg>r</reg>mma</hi>ṉ <hi rend="grantha">brāhma</hi>ṇi kumāriccāḷi E<unclear>ṭup</unclear>picca <hi rend="grantha">śrī</hi>-cōmicu-<hi rend="grantha">śrī</hi>-vaiku<unclear reason="eccentric_ductus">n</unclear><unclear>ta</unclear>ṉā<unclear>ta</unclear>rkku <hi rend="grantha">bho</hi> <gap reason="lost"/>
                 </p>
                 
             </div>
             
-            <!--<div type="apparatus">
-                
-                </div>
-                
-                <div type="translation" resp="part:emfr">
-                
-                </div>-->
+            <div type="apparatus">
+                <listApp>
+                    <app loc="1">
+                        <lem>kumāriccāḷi</lem>
+                        <rdg source="bib:Nagaswamy1970_02 bib:Mahalingam1988_01">kumāriccāṉi</rdg>
+                        <note><foreign>kumāriccāṉi</foreign> is possibly meant.</note>
+                    </app>
+                </listApp>
+            </div>
             
-            <!--<div type="commentary"> 		
+            <div type="translation" resp="part:emfr">
                 
-                </div>-->
+            </div>
+            
+            <div type="commentary"> 		
+                <p><bibl><ptr target="bib:ARIE1943-1945"/></bibl> (p. 40): <quote>In characters of about the 9th century A.D. Beginning and ends of lines built in. Seems to state that the temple of Vaikuṇṭanāthar was constructed by a Brāhmaṇa lady named Kumariccāṉi.</quote> See <bibl><ptr target="bib:Nagaswamy1970_02"/></bibl> (p. 28): <quote>An inscription in the 8-9th century Tamil characters recording the construction of a Viṣṇu temple called Śrī kōil Śrī Vaikuṇṭatēvar by a Brahmin lady Kumāriccāṇi, the wife of a certain Dharman, is found on a slab built into the ceiling of the <foreign>ardhamaṇḍapa</foreign> of Kariyamāṇikka Vaikuṇṭa Varadarājar temple.</quote></p>
+            </div>
             
             <div type="bibliography">
                 
                 <p>Reported in <bibl><ptr target="bib:ARIE1943-1945"/></bibl> (ARIE/1943-1945/B/1944-1945/10), in <bibl><ptr target="bib:Nagaswamy1970_02"/></bibl> (Damilica 1, inscription from Civaṉvayil), and in <bibl><ptr target="bib:Mahalingam1988_01"/></bibl> (IP 372).</p>
-                <p>ASI transcript and estampage, if any, yet to be consulted.</p>
+                <p>This edition by Emmanuel Francis, based on the ASI estampage and transcript available on BharatSHRI.</p>
                 
                 <listBibl type="primary">
                     
