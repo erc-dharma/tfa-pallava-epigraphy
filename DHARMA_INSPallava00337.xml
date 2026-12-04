@@ -28,7 +28,7 @@
                 <msDesc>
                     <msIdentifier><repository>as per external metadata</repository></msIdentifier>
                     <msContents>
-                        <summary>See <bibl><ptr target="bib:ARIE1943-1945"/></bibl> (p. 40): <quote>Incomplete. Mentions the <foreign>sabhā</foreign> of Civanvāyal and Niṉṟaiyūr.</quote></summary>
+                        <summary></summary>
                     </msContents>
                     <physDesc>
                         <handDesc>
@@ -56,13 +56,26 @@
                 
                 <p>
                     kampava<supplied reason="lost">r</supplied>maṟku yāṇṭu pati <gap reason="lost"/>
-                    <lb n="2"/>...
+                </p>
+                
+                <p>
+                    <gap reason="lost"/>                    
+                    <lb n="2"/><unclear>civaṉvāyal</unclear> <hi rend="grantha">sa<unclear>bhai</unclear></hi><unclear>yō</unclear>m pakkal niṉṟayūr <gap reason="lost"/>
                 </p>
                 
             </div>
             
             <div type="apparatus">
-                
+                <listApp>
+                    <app loc="2">
+                        <lem><unclear>civaṉvāyal</unclear> <hi rend="grantha">sa<unclear>bhai</unclear></hi><unclear>yō</unclear>m</lem>
+                        <rdg source="bib:ASI"><gap reason="lost"/> civaṉvāyal <hi rend="grantha">sabhai</hi>yōm</rdg>
+                    </app>
+                    <app loc="2">
+                        <lem>niṉṟayūr</lem>
+                        <rdg source="bib:ASI">niṉṟaiyūr</rdg>
+                    </app>
+                </listApp>
             </div>
             
             <div type="translation" resp="part:emfr">
@@ -70,7 +83,7 @@
             </div>
             
             <div type="commentary">      		
-                
+                <p><bibl><ptr target="bib:ARIE1943-1945"/></bibl> (p. 40): <quote>Incomplete. Mentions the <foreign>sabhā</foreign> of Civaṉvāyal and Niṉṟaiyūr.</quote></p>
             </div>
             
             <div type="bibliography">
@@ -80,11 +93,9 @@
                 
                 <listBibl type="primary">
                     
-                    <bibl n="IP">
-                        <ptr target="bib:Mahalingam1988_01"/>
-                        <citedRange unit="item">337</citedRange>
-                        <citedRange unit="page">736</citedRange>
-                    </bibl>
+                    <bibl n="ASI">
+                        <ptr target="bib:ASI"/>
+                    </bibl>                    
                     
                 </listBibl>
                 
@@ -95,7 +106,14 @@
                         <citedRange unit="page">40</citedRange>
                         <citedRange unit="appendix">B/1944-1945</citedRange>
                         <citedRange unit="item">13</citedRange>
-                    </bibl>              
+                    </bibl>     
+                    
+                    <bibl n="IP">
+                        <ptr target="bib:Mahalingam1988_01"/>
+                        <citedRange unit="item">337</citedRange>
+                        <citedRange unit="page">736</citedRange>
+                    </bibl>
+                    
                     
                 </listBibl>
                 

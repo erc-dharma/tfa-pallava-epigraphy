@@ -55,13 +55,33 @@
                 </ab>
                 
                 <p>
-                    teḷḷāṟṟ' eṟinta nantippōttarayar<supplied reason="lost">kku</supplied>
+                    teḷḷāṟṟ' eṟinta nanti-p-pōttar<choice><orig>a</orig><reg>ai</reg></choice>yar<supplied reason="lost">kku</supplied>
                     <lb n="2"/>yāṇṭu patiṉ eṭṭ-āvatu <choice><orig>ñ</orig><reg>n</reg></choice>āḷ iru-nūṟṟu-t toṇ
                     <lb n="3" break="no"/>ṇūṟṟ' eṭṭiṉāl
                 </p>
                 <p>
                     tiruvoṟṟiyūr <hi rend="grantha">mahāde</hi>va-<hi rend="grantha">bha</hi>ṭārarkk' ira
-                    <lb n="4" break="no"/>ṇṭu nantā-viḷakk' erippataṟku-k kuṭutta poṉ ...
+                    <lb n="4" break="no"/>ṇṭu nantā-viḷakk' erippataṟku-k kuṭutta poṉ ṉi
+                    <lb n="5" break="no"/>ṟai nūṟṟ' aiṅ-kaḻañcu
+                </p>
+                <p>
+                    Ip-poṉ koṇṭu Itaṉ pa
+                    <lb n="6" break="no"/><supplied reason="lost">li</supplied>caiyāl niyati nāḻi ney koṇṭu ceṉṟu <hi rend="grantha">Āṭī</hi>
+                    <lb n="7" break="no"/>yār kaiyiṟ karu nāḻiyāl<hi rend="check">lā</hi>ntu kuṭuttu In
+                    <lb n="8" break="no"/><gap reason="lost" quantity="5" unit="character" precision="low"/> muṭṭāmai Erippippōm āṉōm pa
+                    <lb n="9" break="no"/><gap reason="lost" quantity="5" unit="character" precision="low"/> nāyaṟu-nāṭṭu nantiyam-pākkattu <hi rend="grantha">sa</hi>
+                    <lb n="10" break="no"/><supplied reason="lost">bhaiyōm</supplied>
+                </p>
+                <p>
+                    <supplied reason="lost">I</supplied>t-<hi rend="grantha">dharmmam rakṣi</hi>ppār <hi rend="grantha">brahma-soma</hi>
+                    <lb n="11" break="no"/><gap reason="lost" quantity="6" unit="character" precision="low"/><!--ASI: (ṭikaḷ)--> nālvar <hi rend="grantha">mahāpra</hi>tikaḷum kāmak
+                    <lb n="12" break="no"/><gap reason="lost" quantity="6" unit="character" precision="low"/> <unclear>rum kāvatikaḷum</unclear> paṉ<hi rend="grantha">māheśva</hi>
+                    <lb n="13" break="no"/><gap reason="lost" quantity="6" unit="character" precision="low"/> <unclear>te</unclear>ḷḷaṟ<unclear>ṟ' eṟinta</unclear> nantippō
+                    <lb n="14" break="no"/><gap reason="lost" quantity="6" unit="character" precision="low"/> ...
+                    <lb n="15" break="no"/><gap reason="lost" quantity="6" unit="character" precision="low"/> ...
+                    <lb n="16" break="no"/><gap reason="lost" quantity="6" unit="character" precision="low"/> ...
+                    <lb n="17" break="no"/><gap reason="lost" quantity="6" unit="character" precision="low"/> ...
+                    <lb n="18" break="no"/><gap reason="lost"/>
                 </p>
                 
             </div>
@@ -79,7 +99,7 @@
             </div>
             
             <div type="bibliography">
-                                
+                
                 <p>Reported in <bibl><ptr target="bib:ARIE1937-1938"/></bibl> (ARIE/1937-1938/B/1937-1938/162) and in <bibl><ptr target="bib:Mahalingam1988_01"/></bibl> (IP 329).</p>
                 <p>This edition by Emmanuel Francis based on the ASI estampage and transcript available on BharatSHRI.</p>
                 

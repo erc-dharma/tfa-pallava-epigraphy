@@ -50,26 +50,43 @@
             
             <div type="edition" xml:lang="tam-Latn" rendition="class:tamil maturity:83215">
                 
-                <p>
-                    <lb n="1"/><gap reason="lost"/> ... 
-                    <lb n="2"/><gap reason="lost"/> ... 
-                    <lb n="3"/><gap reason="lost"/> ... 
-                    <lb n="4"/><gap reason="lost"/> ... 
-                </p>
+                <div type="textpart" n="A">
+                    <p>
+                        <lb n="1"/><gap reason="lost"/> rāyita-pa<hi rend="grantha">nma</hi>ku yāṇṭu <choice><orig>Añc</orig><reg>Aint</reg></choice>-āvatu
+                    </p>
+                    
+                    <p>
+                        Īkkāṭṭu-k kōṭṭattu perum<choice><orig>u</orig><reg>ū</reg></choice>r-nāṭṭu perum<choice><orig>u</orig><reg>ū</reg></choice>r neṟ 
+                        <lb n="2"/><gap reason="lost"/> ... 
+                        <lb n="3"/><gap reason="lost"/> ... 
+                        <lb n="4"/><gap reason="lost"/> ... 
+                    </p>
+                </div>
+                
+                <div type="textpart" n="B">
+                    <p>
+                        <lb n="1"/>
+                    </p>
+                </div>
                 
             </div>
             
-            <!--<div type="apparatus">
+            <div type="apparatus">
                 
-                </div>
-                
-                <div type="translation" resp="part:emfr">
-                
-                </div>-->
+            </div>
             
-            <!--<div type="commentary"> 		
+            <div type="translation" resp="part:emfr">
                 
-                </div>-->
+            </div>
+            
+            <div type="commentary"> 		
+                <div type="textpart" n="A">
+                    <p><ptr target="bib:ASI"/>: <quote>Fragmentary and incomplete.</quote></p>
+                </div>
+                <div type="textpart" n="B">
+                    <p><ptr target="bib:ASI"/>: <quote>Single line of writing on another slab.</quote></p>
+                </div>
+            </div>
             
             <div type="bibliography">
                 
@@ -78,13 +95,11 @@
                 
                 <listBibl type="primary">
                     
-                    <bibl n="IP">
-                        <ptr target="bib:Mahalingam1988_01"/>
-                        <citedRange unit="item">343</citedRange>
-                        <citedRange unit="page">742</citedRange>
-                    </bibl>
+                    <bibl n="ASI">
+                        <ptr target="bib:ASI"/>
+                    </bibl>                    
                     
-                </listBibl>
+                </listBibl>        
                 
                 <listBibl type="secondary">
                     
@@ -93,7 +108,13 @@
                         <citedRange unit="page">49</citedRange>
                         <citedRange unit="appendix">B/1952-1953</citedRange>
                         <citedRange unit="item">236</citedRange>
-                    </bibl>         
+                    </bibl>        
+                    
+                    <bibl n="IP">
+                        <ptr target="bib:Mahalingam1988_01"/>
+                        <citedRange unit="item">343</citedRange>
+                        <citedRange unit="page">742</citedRange>
+                    </bibl>
                     
                 </listBibl>
                 
