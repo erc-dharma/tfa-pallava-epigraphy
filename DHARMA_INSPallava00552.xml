@@ -62,7 +62,7 @@
                     <lb n="5" break="no"/>tt-āvatu
                 </p>
                 <p>
-                    vem
+                    vēm
                     <lb n="6" break="no"/>paṉ kuṇavaṉ-ā<choice><sic>ḷ</sic><corr>ṉ</corr></choice>a
                     <lb n="7"/>k<choice><orig>i</orig><reg>ī</reg></choice>raṉūr kaṅkaṉ
                     <lb n="8"/>tāḻi virālai I
@@ -84,17 +84,15 @@
                     </app>
                     
                     <app loc="5">
-                        <lem>vem
-                            <lb n="6" break="no"/>paṉ</lem>
-                        <rdg source="bib:Palamurukan+al2025_01 bib:Pirakas+al2024_01">vēm
-                            <lb n="6" break="no"/>paṉ</rdg>
+                        <lem source="bib:Pirakas+al2024_01 bib:Palamurukan+al2025_01">vēm
+                            <lb n="6" break="no"/>paṉ</lem>                        
                         <rdg source="bib:Rajan2026_01">vem
                             <lb n="6" break="no"/>paṉa</rdg>
                     </app>
                     
                     <app loc="6">
                         <lem>kuṇavaṉā<choice><sic>ḷ</sic><corr>ṉ</corr></choice>a</lem>
-                        <rdg source="bib:Palamurukan+al2025_01 bib:Pirakas+al2024_01">kuṇavaṉāḷa</rdg>
+                        <rdg source="bib:Pirakas+al2024_01 bib:Palamurukan+al2025_01">kuṇavaṉāḷa</rdg>
                         <rdg source="bib:Rajan2026_01">kuṇavaṉāṉa</rdg>
                     </app>
                     
@@ -134,6 +132,7 @@
                     This is the sluice <supplied reason="explanation"><foreign>tūmpu</foreign></supplied>
                     that
                     ...
+                    <hi rend="italic">alias</hi> Vempaṉ Kuṇavaṉ
                     put/gave <supplied reason="explanation"><foreign>iṭṭa</foreign></supplied>.
                 </p>
                 
@@ -156,16 +155,16 @@
                 
                 <listBibl type="primary">
                     
-                    <bibl>
+                    <bibl n="P1">
                         <ptr target="bib:Pirakas+al2024_01"/>
                     </bibl>
                     
-                    <bibl>
+                    <bibl n="P2">
                         <ptr target="bib:Palamurukan+al2025_01"/>
                         <citedRange unit="page">205</citedRange>
                     </bibl>
                     
-                    <bibl>
+                    <bibl n="R">
                         <ptr target="bib:Rajan2026_01"/>
                         <citedRange unit="page">214-215</citedRange>
                     </bibl>                    
