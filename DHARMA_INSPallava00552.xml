@@ -28,7 +28,7 @@
                 <msDesc>
                     <msIdentifier><repository>as per external metadata</repository></msIdentifier>
                     <msContents>
-                        <summary></summary>
+                        <summary>Stela. Construction of a sluice.</summary>
                     </msContents>
                     <physDesc>
                         <handDesc>
@@ -64,26 +64,61 @@
                 <p>
                     vem
                     <lb n="6" break="no"/>paṉ kuṇavaṉ-ā<choice><sic>ḷ</sic><corr>ṉ</corr></choice>a
-                    <lb n="7"/>k<choice><orig>i</orig><reg>ī</reg></choice>raṉuṟ kaṅkaṉ
-                    <lb n="8"/>tāḻi virarālai I
-                    <lb n="9" break="no"/>ṭṭa tū<unclear>mpu</unclear> c<unclear>o</unclear>
+                    <lb n="7"/>k<choice><orig>i</orig><reg>ī</reg></choice>raṉūr kaṅkaṉ
+                    <lb n="8"/>tāḻi virālai I
+                    <lb n="9" break="no"/>ṭṭa tū<unclear>mpu</unclear> c<unclear cert="low">o</unclear>
                     <lb n="10" break="no"/><gap reason="lost" quantity="3" unit="character"/> <unclear>nā</unclear>mi                    
                 </p>   
                 
             </div>
             
-            <!--<div type="apparatus">
+            <div type="apparatus">
                 
                 <listApp>
-                
-                <app loc="0">
-                <lem></lem>
-                <rdg source="bib:..."></rdg>
-                </app>
-                
+                    
+                    <app loc="0">
+                        <lem></lem>
+                        <rdg source="bib:Palamurukan+al2025_01"></rdg>
+                        <rdg source="bib:Rajan2026_01"></rdg>
+                        <rdg source="bib:Pirakas+al2024_01"></rdg>
+                    </app>
+                    
+                    <app loc="5">
+                        <lem>vem
+                            <lb n="6" break="no"/>paṉ</lem>
+                        <rdg source="bib:Palamurukan+al2025_01 bib:Pirakas+al2024_01">vēm
+                            <lb n="6" break="no"/>paṉ</rdg>
+                        <rdg source="bib:Rajan2026_01">vem
+                            <lb n="6" break="no"/>paṉa</rdg>
+                    </app>
+                    
+                    <app loc="6">
+                        <lem>kuṇavaṉā<choice><sic>ḷ</sic><corr>ṉ</corr></choice>a</lem>
+                        <rdg source="bib:Palamurukan+al2025_01 bib:Pirakas+al2024_01">kuṇavaṉāḷa</rdg>
+                        <rdg source="bib:Rajan2026_01">kuṇavaṉāṉa</rdg>
+                    </app>
+                    
+                    <app loc="7">
+                        <lem>k<choice><orig>i</orig><reg>ī</reg></choice>raṉūr</lem>
+                        <rdg source="bib:Palamurukan+al2025_01">kiraṉūr</rdg>
+                        <rdg source="bib:Pirakas+al2024_01 bib:Rajan2026_01">kīraṉūr</rdg>
+                    </app>
+                    
+                    <app loc="8">
+                        <lem source="bib:Pirakas+al2024_01 bib:Rajan2026_01">virālai</lem>
+                        <rdg source="bib:Palamurukan+al2025_01">virarālai</rdg>
+                    </app>
+                    
+                    <app loc="9">
+                        <lem>c<unclear cert="low">o</unclear></lem>                        
+                        <rdg source="bib:Pirakas+al2024_01">cē<unclear>ru</unclear></rdg>
+                        <rdg source="bib:Palamurukan+al2025_01">cēru</rdg>
+                        <rdg source="bib:Rajan2026_01">co</rdg>
+                    </app>
+                    
                 </listApp>    			
                 
-                </div>-->
+            </div>
             
             <div type="translation" resp="part:emfr">
                 
@@ -99,7 +134,7 @@
                     This is the sluice <supplied reason="explanation"><foreign>tūmpu</foreign></supplied>
                     that
                     ...
-                    gave <supplied reason="explanation"><foreign>iṭṭa</foreign></supplied>.
+                    put/gave <supplied reason="explanation"><foreign>iṭṭa</foreign></supplied>.
                 </p>
                 
             </div>
@@ -113,21 +148,29 @@
                 <!--<p>Reported in <bibl><ptr target="bib:ARIE..."/></bibl> (ARIE/...).</p>-->
                 
                 <p>
-                    Edited in <!--<bibl><ptr target="bib:"/></bibl>-->, with visual documentation.
+                    Edited in <bibl><ptr target="bib:Pirakas+al2024_01"/></bibl>, in <bibl><ptr target="bib:Palamurukan+al2025_01"/></bibl>, in <bibl><ptr target="bib:Rajan2026_01"/></bibl>, with visual documentation.
                 </p>
                 
                 <p>This edition by Emmanuel Francis, based on previous editions and visual documentation available on the internet (see <ref target="https://www.facebook.com/bala.murugan.5268750/posts/pfbid0qicRk4MtkuFQiGvMoZPAVgR1gBZa4k8KrbgUX1toVR9MHQSavc7TchCEME52oEkbl">Bala Murugan Facebook, June 25, 2023</ref> and <ref target="https://www.facebook.com/yathrigan.tn/posts/pfbid02d3JHrGqAcVSchowSWpnVEv2hJbT8H5BKCsKioQf33pPa3wjuTNnFsjkXg5rLkvc1l">Yathrigan TN Facebook, August 28, 2024</ref>). Thanks to Centamiḻ Celvaṉ for pointing out the existence of this inscription and for sending relevant documentation.</p>
                 
                 
-                <!--<listBibl type="primary">
+                <listBibl type="primary">
                     
                     <bibl>
-                        <ptr target="bib:"/>
-                        <citedRange unit="page"></citedRange>
-                        <citedRange unit="item"></citedRange>
+                        <ptr target="bib:Pirakas+al2024_01"/>
                     </bibl>
                     
-                </listBibl>-->
+                    <bibl>
+                        <ptr target="bib:Palamurukan+al2025_01"/>
+                        <citedRange unit="page">205</citedRange>
+                    </bibl>
+                    
+                    <bibl>
+                        <ptr target="bib:Rajan2026_01"/>
+                        <citedRange unit="page">214-215</citedRange>
+                    </bibl>                    
+                    
+                </listBibl>
                 
                 <!--<listBibl type="secondary">
                     
