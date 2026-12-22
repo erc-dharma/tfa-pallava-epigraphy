@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://raw.githubusercontent.com/erc-dharma/project-documentation/master/schema/latest/DHARMA_Schema.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://raw.githubusercontent.com/erc-dharma/project-documentation/master/schema/latest/DHARMA_Schema.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?xml-model href="https://raw.githubusercontent.com/erc-dharma/project-documentation/master/schema/latest/DHARMA_SQF.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="eng">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Siyapura grantr, time of Śrīvijayaśivasiṃhavarman, year 25</title>
+                <respStmt>
+                    <resp key="creator">author of digital edition</resp>
+                    <persName ref="part:emfr">
+                        <forename>Emmanuel</forename>
+                        <surname>Francis</surname>
+                    </persName>
+                </respStmt>		
+                <funder>European Research Council (ERC), grant agreement no 809994</funder></titleStmt>
+            <publicationStmt>
+                <authority><ref target="https://dharmalekha.info">DHARMA</ref></authority>
+                <pubPlace>Paris</pubPlace>
+                <idno type="filename">DHARMA_INSPallava00570.xml</idno>
+                <availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+                <date from="2019" to="2026">2019-2026</date>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier><repository>as per external metadata</repository></msIdentifier>
+                    <msContents>
+                        <summary>Set of five copper-plates recording the grant of the village of Siyapura. Found in Dibburu, in Chikkaballapura district, Karnataka.</summary>
+                    </msContents>
+                    <physDesc>
+                        <handDesc>
+                            <p></p>
+                        </handDesc>
+                    </physDesc>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded in TEI/EpiDoc according to the <ref target="https://hal.science/halshs-02888186">DHARMA Encoding Guide for Documentary Editions, version 2</ref></p>
+        </encodingDesc>
+        <revisionDesc>
+            <change who="part:emfr" when="2025-09-14">Creation of the file on therepository</change>
+        </revisionDesc>
+    </teiHeader>
+    <text xml:space="preserve">
+        <body>
+            
+            <div type="edition" xml:lang="san-Latn" rendition="class:brāhmī_southern maturity:undetermined">
+                
+                <pb n="1r"/>
+                
+                <ab>
+                    <pb n="1v"/>
+                    <fw place="left" n="1v">svasti</fw>
+                </ab>
+                
+                <p>
+                    <pb n="1v"/>
+                    <lb n="1v1=1"/>jitam bhagavatā
+                </p>
+                
+                <p>
+                    vijaya-pērūr-āvasakāT
+                    bhagavat-pādānuddhyātasya bappa-bhaṭṭāraka-pāda-bhaktasya parama                   
+                    <lb n="1v2=2"/>-bhāgavatasya ...          
+                    <lb n="1v3=3"/>...
+                    <pb n="2r"/>
+                    <pb n="2v"/>
+                    <pb n="3r"/>
+                    <pb n="3v"/>
+                    <pb n="4r"/>
+                    <pb n="4v"/>
+                    <pb n="5r"/>
+                </p>
+                
+                <pb n="5v"/>
+                
+                
+            </div>
+            
+            <!--<div type="apparatus">
+                
+                <listApp>
+                    
+                    <app loc="0">
+                        <lem></lem>
+                        <rdg source="bib:"></rdg>
+                    </app>
+                    
+                </listApp>    			
+                
+            </div>-->
+            
+            <div type="translation" resp="part:emfr">
+                
+                <p n="1">
+                    Prosperity!
+                </p>
+                
+                <p n="1-">
+                    ...
+                </p>                
+                
+            </div>
+            
+            <div type="commentary">
+                
+            </div>
+            
+            <div type="bibliography">
+                
+                <p>Reported on <ref target="https://www.facebook.com/share/p/1A4PhpLKUk">ASI Facebook</ref> (28-02-2025).</p>
+                               
+                <p>This edition by Emmanuel Francis, based on visual documentation available on the internet. Thanks to Centamiḻ Celvaṉ for pointing out this inscription and sending relevant documentation.</p>
+                                
+                <listBibl type="primary">
+                    
+                    <bibl n="P1">
+                        <ptr target="bib:Pirakas+al2024_01"/>
+                    </bibl>
+                    
+                    <bibl n="P2">
+                        <ptr target="bib:Palamurukan+al2025_01"/>
+                        <citedRange unit="page">205</citedRange>
+                    </bibl>
+                    
+                    <bibl n="R">
+                        <ptr target="bib:Rajan2026_01"/>
+                        <citedRange unit="page">214-215</citedRange>
+                    </bibl>                    
+                    
+                </listBibl>
+                
+                <!--<listBibl type="secondary">
+                    
+                    <bibl n="ARIE">
+                    <ptr target="bib:ARIE..."/>
+                    <citedRange unit="page">...</citedRange>
+                    <citedRange unit="appendix">...</citedRange>
+                    <citedRange unit="item">..</citedRange>    				
+                    </bibl>                    	
+                    
+                    </listBibl>-->
+                
+            </div>
+        </body>
+    </text>
+</TEI>
+
