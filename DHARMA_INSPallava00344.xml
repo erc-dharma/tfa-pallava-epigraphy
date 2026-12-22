@@ -51,12 +51,15 @@
             <div type="edition" xml:lang="tam-Latn" rendition="class:tamil maturity:83215">
                 
                 <ab>
-                    <lb n="1"/><hi rend="grantha">svasti śrī</hi> <g ref="sym:flourish-taperOut" type="punctuation">.</g>
+                    <lb n="1"/><hi rend="grantha">svasti śrī</hi>
                 </ab>
                 
                 <p>
                     kō-vicaiya-A<hi rend="grantha">parā</hi>
-                    <lb n="2"/>...                             
+                    <lb n="2"/><hi rend="grantha">ji</hi>ta ...       
+                    <lb n="3" break="no"/>-muṭṭukūr-nāṭṭu tiru-k-kaṭavūr-nāṭ
+                    <lb n="4" break="no"/>ṭu-k kuṭṭiyāḷi <hi rend="grantha">brahmadhirāja</hi>n tiru
+                    <lb n="5" break="no"/>-Oṟṟiyūr ...
                 </p>
                 
             </div>
@@ -83,15 +86,14 @@
             <div type="bibliography">
                 
                 <p>Reported in <bibl><ptr target="bib:ARIE1937-1938"/></bibl> (ARIE/1937-1938/B/1937-1938/165) and in <bibl><ptr target="bib:Mahalingam1988_01"/></bibl> (IP 344).</p>
-                <p>This edition by Emmanuel Francis based on the ASI estampage and transcript available on BharatSHRI.</p>
+                <p>Edited in <bibl><ptr target="bib:Cuvaminatan2020_01"/></bibl> (Āvaṇam 31.3).</p>
+                <p>This edition by Emmanuel Francis based on the ASI estampage and transcript available on BharatSHRI and on <bibl><ptr target="bib:Cuvaminatan2020_01"/></bibl>.</p>
                 
                 <listBibl type="primary">
-                    
-                    <bibl n="IP">
-                        <ptr target="bib:Mahalingam1988_01"/>
-                        <citedRange unit="item">344</citedRange>
-                        <citedRange unit="page">743</citedRange>
-                    </bibl>
+                                        
+                    <bibl n="C">
+                        <ptr target="bib:Cuvaminatan2020_01"/>                        
+                    </bibl>   
                     
                 </listBibl>
                 
@@ -100,7 +102,13 @@
                     <bibl>
                         <ptr target="bib:ARIE1937-1938"/>
                         <citedRange unit="mixed">Page 24, appendix B/1937-1938, no. 165; p. 87, § 25</citedRange>
-                    </bibl>         
+                    </bibl>   
+                    
+                    <bibl n="IP">
+                        <ptr target="bib:Mahalingam1988_01"/>
+                        <citedRange unit="item">344</citedRange>
+                        <citedRange unit="page">743</citedRange>
+                    </bibl>
                     
                 </listBibl>
                 
