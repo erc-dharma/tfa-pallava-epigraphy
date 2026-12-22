@@ -56,20 +56,45 @@
                 
                 <p>
                     kō-vicaiya-A<hi rend="grantha">parā</hi>
-                    <lb n="2"/><hi rend="grantha">ji</hi>ta ...       
-                    <lb n="3" break="no"/>-muṭṭukūr-nāṭṭu tiru-k-kaṭavūr-nāṭ
-                    <lb n="4" break="no"/>ṭu-k kuṭṭiyāḷi <hi rend="grantha">brahmadhirāja</hi>n tiru
+                    <lb n="2" break="no"/><hi rend="grantha">ji</hi><supplied reason="omitted">ta</supplied>-va<hi rend="grantha">rmma</hi>ṟku yāṇṭ' aint-āvatu <unclear>k</unclear><choice><orig><unclear>i</unclear></orig><reg>ī</reg></choice>       
+                    <lb n="3" break="no"/>ḻ-muṭṭukūr-nāṭṭu tiru-k-kaṭavūr-nāṭ
+                    <lb n="4" break="no"/>ṭu-k kuṭṭiyāḷi <hi rend="grantha">brahmādhirāja</hi>n tiru
                     <lb n="5" break="no"/>-Oṟṟiyūr ...
                 </p>
                 
             </div>
             
             <div type="apparatus">
-                
+                <listApp>
+                    <app loc="0">
+                        <lem source="bib:ASI"></lem>
+                        <rdg source="bib:Cuvaminatan2020_01"></rdg>
+                    </app>
+                    
+                    <app loc="1">
+                        <lem source="bib:ASI">A<hi rend="grantha">parā</hi>
+                    <lb n="2" break="no"/><hi rend="grantha">ji</hi><supplied reason="omitted">ta</supplied></lem>
+                        <rdg source="bib:Cuvaminatan2020_01">Aparā
+                    <lb n="2" break="no"/><hi rend="grantha">ji</hi>ta</rdg>
+                    </app>
+                    
+                    <app loc="2">
+                        <lem source="bib:ASI">yāṇṭaintāvatu</lem>
+                        <rdg source="bib:Cuvaminatan2020_01">yāṇṭu Aintāvatu</rdg>
+                    </app>
+                    
+                    <app loc="4">
+                        <lem source="bib:ASI"><hi rend="grantha">brahmādhirāja</hi>n</lem>
+                        <rdg source="bib:Cuvaminatan2020_01">pirammātirā<hi rend="grantha">ja</hi>ṉ</rdg>
+                    </app>
+                    
+                </listApp>
             </div>
             
             <div type="translation" resp="part:emfr">
-                
+                <p n="1">Prosperity! Fortune!</p>
+                <p n="1-2">Fifth year of the victorious king Aparajitavarmaṉ.</p>
+                <p n="2-"></p>
             </div>
             
             <div type="commentary"> 		
@@ -91,6 +116,10 @@
                 
                 <listBibl type="primary">
                                         
+                    <bibl n="ASI">
+                        <ptr target="bib:ASI"/>
+                    </bibl>
+                    
                     <bibl n="C">
                         <ptr target="bib:Cuvaminatan2020_01"/>                        
                     </bibl>   
