@@ -96,6 +96,7 @@
                     Edited in <bibl><ptr target="bib:VaidyanathaAiyar+SwaminathaAiyar1929_02"/></bibl> and translated in <bibl><ptr target="bib:SrinivasaAiyar1941_01"/></bibl> (IPS 16).
                     Text and summary in <bibl><ptr target="bib:Mahalingam1988_01"/></bibl> (IP 79).
                     Visual documentation in <bibl><ptr target="bib:Rajan+al2023_01"/></bibl> (vol. 1, p. 154, fig. 4.9; p. 425, fig. 7.17; vol. 2, p. 625, figs. 9.12 36-38).
+                    Edited in <bibl><ptr target="bib:Rajan2026_01"/></bibl>, with visual documentation.
                 </p>
                 <p>This digital edition by Emmanuel Francis, based on the previous edition(s) and visual documentation in <bibl><ptr target="bib:Rajan+al2023_01"/></bibl>.</p>
                 
@@ -113,6 +114,11 @@
                         <citedRange unit="item">79</citedRange>
                     </bibl>
                     
+                    <bibl n="R">
+                        <ptr target="bib:Rajan2026_01"/>
+                        <citedRange unit="page">192-193</citedRange>
+                        <citedRange unit="item">4</citedRange>
+                    </bibl>  
                 </listBibl>
                 
                 <listBibl type="secondary">                    

@@ -134,7 +134,6 @@
                     Fourteenth year of the glorious (?) <supplied reason="explanation"><foreign><hi rend="grantha">śrī</hi> <unclear>ma</unclear></foreign><note>That is: <foreign><hi rend="grantha">śrī</hi>man</foreign> ?</note></supplied> victorious king Nantivikkiramaparumaṉ.<note>Sanskrit Nandivikramavarman.</note>
                 </p>
                 
-                
                 <p n="5-8">
                     <supplied reason="subaudible">This is the</supplied> work <supplied reason="explanation"><foreign>ceykai</foreign></supplied> <supplied reason="subaudible">of</supplied> Kuḻaṉ, son <supplied reason="subaudible">of</supplied> Cēttaṉ, landowner <supplied reason="subaudible">in</supplied> <gap reason="lost"/>ṭṭimaṟu <supplied reason="subaudible">in</supplied> Ōkūr, in the <gap reason="lost"/>nāṭu, <supplied reason="subaudible">itself</supplied> in the Pālūrkōṭṭam. 
                 </p>
@@ -154,6 +153,7 @@
                 <p>
                     Edited in <bibl><ptr target="bib:Dayalan2005_01"/></bibl>.
                     Edited in <bibl><ptr target="bib:Irajagopal2022_01"/></bibl>, with visual documentation (p. 288).
+                    Edited in <bibl><ptr target="bib:Rajan2026_01"/></bibl>, with visual documentation.
                 </p>
                 
                 <p>This edition by Emmanuel Francis, based on visual documentation in <bibl><ptr target="bib:Irajagopal2022_01"/></bibl>.</p>
@@ -173,6 +173,12 @@
                         <citedRange unit="page">236</citedRange>
                         <citedRange unit="item">698/2022</citedRange>
                     </bibl>
+                    
+                    <bibl n="R">
+                        <ptr target="bib:Rajan2026_01"/>
+                        <citedRange unit="page">190-191</citedRange>
+                        <citedRange unit="item">3</citedRange>
+                    </bibl>             
                     
                 </listBibl>
                 

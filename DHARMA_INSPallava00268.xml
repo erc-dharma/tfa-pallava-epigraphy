@@ -73,7 +73,8 @@
                 <p>
                     Edited in <bibl><ptr target="bib:VaidyanathaAiyar+SwaminathaAiyar1929_02"/></bibl> (IPS 11).
                     Text and summary in <bibl><ptr target="bib:Mahalingam1988_01"/></bibl> (IP 268).
-                    Visual documentation in <bibl><ptr target="bib:Rajan+al2023_01"/></bibl> (vol. 1, p. 319, fig. 6.35; p. 430, fig. 7.19; vol. 2, p. 380, fig. 9.7 135).                
+                    Visual documentation in <bibl><ptr target="bib:Rajan+al2023_01"/></bibl> (vol. 1, p. 319, fig. 6.35; p. 430, fig. 7.19; vol. 2, p. 380, fig. 9.7 135).
+                    Edited in <bibl><ptr target="bib:Rajan2026_01"/></bibl>, with visual documentation.
                 </p>
                 
                 <p>This revised edition by Emmanuel Francis, based on photos (2015, by Emmanuel Francis).</p>
@@ -91,6 +92,12 @@
                         <citedRange unit="item">268</citedRange>
                         <citedRange unit="page">649</citedRange>
                     </bibl>
+                    
+                    <bibl n="R">
+                        <ptr target="bib:Rajan2026_01"/>
+                        <citedRange unit="page">202-203</citedRange>
+                        <citedRange unit="item">9</citedRange>
+                    </bibl>  
                     
                 </listBibl> 
                 
@@ -110,7 +117,8 @@
                         <ptr target="bib:VaidyanathaAiyar+SwaminathaAiyar1929_01"/>
                         <citedRange unit="item">11</citedRange>
                         <citedRange unit="page">TBC</citedRange>
-                    </bibl>                    
+                    </bibl>  
+                    
                     
                 </listBibl>
                 

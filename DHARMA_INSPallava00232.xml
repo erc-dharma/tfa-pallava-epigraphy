@@ -110,6 +110,7 @@
                     Edited in <bibl><ptr target="bib:VenkatasubbaAyyar1943_01"/></bibl> (SII 12.110).
                     Text and summary in <bibl><ptr target="bib:Mahalingam1988_01"/></bibl> (IP 232).
                     Edited in <bibl><ptr target="bib:Civanantam2018_01"/></bibl>.
+                    Edited in <bibl><ptr target="bib:Rajan2026_01"/></bibl>, with visual documentation.
                 </p>
                 <p>This digital edition by Emmanuel Francis, based on previous edition(s).</p>
                 
@@ -133,6 +134,11 @@
                         <citedRange unit="page">256</citedRange>
                     </bibl>
                     
+                    <bibl n="R">
+                        <ptr target="bib:Rajan2026_01"/>
+                        <citedRange unit="page">230-231</citedRange>
+                        <citedRange unit="item">23</citedRange>
+                    </bibl>
                 </listBibl>
                 
                 <listBibl type="secondary">
