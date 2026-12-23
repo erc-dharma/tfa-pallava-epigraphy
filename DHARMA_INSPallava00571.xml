@@ -8,7 +8,7 @@
     <teiHeader>
         <fileDesc>
             <titleStmt>
-                <title>Siyapura grantr, time of Śrīvijayaśivasiṁhavarman, year 25</title>
+                <title>Siyapura grant, time of Śrīvijayaśivasiṁhavarman, year 25</title>
                 <respStmt>
                     <resp key="creator">author of digital edition</resp>
                     <persName ref="part:emfr">
@@ -65,15 +65,25 @@
                 <p>
                     vijaya-pērūr-āvasakāT
                     bhagavat-pādānuddhyātasya bappa-bhaṭṭāraka-pāda-bhaktasya parama                   
-                    <lb n="1v2=2"/>-bhāgavatasya ...          
-                    <lb n="1v3=3"/>...
+                    <lb n="1v2=2"/>-bhāgavatasya bhāradvāja-sagotrasya pallavānām mahārājasya śrī-vijaya-śiva-siṅhavarmma          
+                    <lb n="1v3=3"/>ṇaḥ vijaya-kalyāṇābhyudaya-karaḥ saṃvatsaraḥ pañcaviṃṣaḥ karttika-śukla-pakṣa-dvādaśī-tithiḥ
                     <pb n="2r"/>
+                    <lb n="2r1=4"/>Uttara-proṣṭhapadā-nakṣatra Anayānupūrvyā Upendra-sama-vīryyasya sarvvatra-pra<hi rend="check">tyāta</hi>-ya
+                    <lb n="2r2=5"/>śaso mahārājasya śrī-vijaya-skandava<unclear>r</unclear>mmaṇaḥ pautraḥ Amṛta-viṣa-sama-prasāda-kopasya
+                    <lb n="2r3=6"/>pratāpopanata-rāja-maṇḍalasya sakala-dakṣiṇā-paṭhādhipateḥ mahār<choice><sic>a</sic><corr>ā</corr></choice>jasya śrī-nandi
                     <pb n="2v"/>
                     <pb n="3r"/>
                     <pb n="3v"/>
                     <pb n="4r"/>
                     <pb n="4v"/>
+                    <lb n="4v1=22"/>... <unclear>sva</unclear>n dātuṃ su-mahac cha<choice><sic>t</sic><corr>k</corr></choice>ya<unclear>n</unclear> duḥkha<unclear>m</unclear>
+                    <lb n="4v2=23"/>... nupālanam
+                </p>
+                <p>
+                    iti mahārāja-sva-mukhājñāpta
+                    <lb n="4v3=24"/>... likhiteyam paṭṭikā <g ref="sym:doubleBar" type="punctuation">.</g> svasty astu jagate <g ref="sym:bar" type="punctuation">.</g>
                     <pb n="5r"/>
+                    
                 </p>
                 
                 <pb n="5v"/>
@@ -114,7 +124,7 @@
                 
                 <p>Reported on <ref target="https://www.facebook.com/share/p/1A4PhpLKUk">ASI Facebook</ref> (28-02-2025).</p>
                                
-                <p>This edition by Emmanuel Francis, based on visual documentation available on the internet. Thanks to Centamiḻ Celvaṉ for pointing out this inscription and sending relevant documentation.</p>
+                <p>This edition by Emmanuel Francis, based on visual documentation available on the internet. Thanks to Centamiḻ Celvaṉ for pointing out this inscription and sending relevant documentation. Complete visual documentation yet to be obtained.</p>
                                 
                 <listBibl type="primary">
                     
