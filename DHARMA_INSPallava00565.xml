@@ -20,7 +20,7 @@
             <publicationStmt>
                 <authority><ref target="https://dharmalekha.info">DHARMA</ref></authority>
                 <pubPlace>Paris</pubPlace>
-                <idno type="filename">DHARMA_INSPallava00552.xml</idno>
+                <idno type="filename">DHARMA_INSPallava00565.xml</idno>
                 <availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
                 <date from="2019" to="2026">2019-2026</date>
             </publicationStmt>
@@ -42,7 +42,7 @@
             <p>Encoded in TEI/EpiDoc according to the <ref target="https://hal.science/halshs-02888186">DHARMA Encoding Guide for Documentary Editions, version 2</ref></p>
         </encodingDesc>
         <revisionDesc>
-            <change who="part:emfr" when="2025-09-14">Creation of the file on therepository</change>
+            <change who="part:emfr" when="2026-12-22">Creation of the file on therepository</change>
         </revisionDesc>
     </teiHeader>
     <text xml:space="preserve">
