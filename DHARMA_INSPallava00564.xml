@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://raw.githubusercontent.com/erc-dharma/project-documentation/master/schema/latest/DHARMA_Schema.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://raw.githubusercontent.com/erc-dharma/project-documentation/master/schema/latest/DHARMA_Schema.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?xml-model href="https://raw.githubusercontent.com/erc-dharma/project-documentation/master/schema/latest/DHARMA_SQF.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="eng">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Vēkuppaṭṭi, time of Arikulakesarin Muttaraiyar, year 25</title>
+                <respStmt>
+                    <resp key="creator">author of digital edition</resp>
+                    <persName ref="part:emfr">
+                        <forename>Emmanuel</forename>
+                        <surname>Francis</surname>
+                    </persName>
+                </respStmt>		
+                <funder>European Research Council (ERC), grant agreement no 809994</funder></titleStmt>
+            <publicationStmt>
+                <authority><ref target="https://dharmalekha.info">DHARMA</ref></authority>
+                <pubPlace>Paris</pubPlace>
+                <idno type="filename">DHARMA_INSPallava00564.xml</idno>
+                <availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+                <date from="2019" to="2026">2019-2026</date>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier><repository>as per external metadata</repository></msIdentifier>
+                    <msContents>
+                        <summary>Stone inscription. Construction of a sluice.</summary>
+                    </msContents>
+                    <physDesc>
+                        <handDesc>
+                            <p></p>
+                        </handDesc>
+                    </physDesc>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded in TEI/EpiDoc according to the <ref target="https://hal.science/halshs-02888186">DHARMA Encoding Guide for Documentary Editions, version 2</ref></p>
+        </encodingDesc>
+        <revisionDesc>
+            <change who="part:emfr" when="2026-12-22">Creation of the file on the repository</change>
+        </revisionDesc>
+    </teiHeader>
+    <text xml:space="preserve">
+        <body>
+            
+            <div type="edition" xml:lang="tam-Latn" rendition="class:tamil maturity:vernacular">
+                
+                <ab>
+                    <lb n="1"/><hi rend="grantha">svasti śrī</hi>
+                </ab>
+                
+                <p>
+                    yāṇṭu mu
+                    <lb n="2" break="no"/>ppatt' <choice><orig>a</orig><reg>ai</reg></choice>ñc-āvatu
+                </p>
+                
+                <p>
+                    <lb n="3"/>Ivv-āṇṭu Ik-ku
+                    <lb n="4" break="no"/>ḻattil kumiḻiyu
+                    <lb n="5" break="no"/>m kaṟkālum miṇ
+                    <lb n="6" break="no"/>ṭakamum kaṭaiyaṅ
+                    <lb n="7"/>kiṇaṟum ceyvit
+                    <lb n="8" break="no"/>tāṉ Aṇṭaṅ kā
+                    <lb n="9" break="no"/>ṇappēr-āyiṉa Ari
+                    <lb n="10" break="no"/>kula-kēcari muttarai
+                    <lb n="11" break="no"/>yaṉ-ēṉ
+                </p>   
+                
+            </div>
+            
+            <div type="apparatus">
+                
+                <listApp>
+                    
+                    <app loc="0">
+                        <lem></lem>
+                        <rdg source="bib:Rajan2026_01"></rdg>
+                    </app>                    
+                    
+                </listApp>    			
+                
+            </div>
+            
+            <div type="translation" resp="part:emfr">
+                
+                <p n="1">
+                    Prosperity! Fortune!
+                </p>
+                
+                <p n="1-2">
+                    Thirty-fifth year.
+                </p>
+                
+                <p n="3-11">
+                    In this year,
+                    he who had
+                    a sluice <supplied reason="explanation"><foreign>kumiḻi</foreign></supplied>, a stone channel <supplied reason="explanation"><foreign>kaṟ-kāl</foreign></supplied>, a lift place (?) <supplied reason="explanation"><foreign>miṇṭ-akam</foreign></supplied>, and a <gap reason="ellipsis"/> <supplied reason="explanation"><foreign>kaṭaiyam</foreign></supplied> well <supplied reason="explanation"><foreign>kiṇaṟu</foreign></supplied>
+                    done in this tank
+                    is I, Arikulakēcari<note>Sanskrit Arikulakesarin.</note> Muttaraiyaṉ.
+                </p>
+                
+            </div>
+            
+            <div type="commentary">
+                <p>The regnal year is presumably that of the donor Arikulakesarn Muttaraiyar.</p>
+            </div>
+            
+            <div type="bibliography">
+                
+                <!--<p>Reported in <bibl><ptr target="bib:ARIE..."/></bibl> (ARIE/...).</p>-->
+                
+                <p>
+                    Edited in <bibl><ptr target="bib:Rajan2026_01"/></bibl>, with visual documentation.
+                </p>
+                
+                <p>This edition by Emmanuel Francis, based on previous edition(s).</p>
+                
+                
+                <listBibl type="primary">
+                    
+                    
+                    <bibl n="R">
+                        <ptr target="bib:Rajan2026_01"/>
+                        <citedRange unit="page">254-255</citedRange>
+                        <citedRange unit="item">35</citedRange>
+                    </bibl>                    
+                    
+                </listBibl>
+                
+                <!--<listBibl type="secondary">
+                    
+                    <bibl n="ARIE">
+                    <ptr target="bib:ARIE..."/>
+                    <citedRange unit="page">...</citedRange>
+                    <citedRange unit="appendix">...</citedRange>
+                    <citedRange unit="item">..</citedRange>    				
+                    </bibl>                    	
+                    
+                    </listBibl>-->
+                
+            </div>
+        </body>
+    </text>
+</TEI>
+
