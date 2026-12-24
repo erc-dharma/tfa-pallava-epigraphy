@@ -28,7 +28,7 @@
                 <msDesc>
                     <msIdentifier><repository>as per external metadata</repository></msIdentifier>
                     <msContents>
-                        <summary>Stone inscription. Name, presumably of the commissioner of the sluice,on which it is inscribed.</summary>
+                        <summary>Pillars of a sluice. Names, presumably of the commissioners of the sluice.</summary>
                     </msContents>
                     <physDesc>
                         <handDesc>
@@ -50,52 +50,86 @@
             
             <div type="edition" xml:lang="tam-Latn" rendition="class:tamil maturity:vernacular">
                 
-                <ab>
-                    <lb n="1"/><hi rend="grantha">śrī</hi>
-                </ab>
+                <div type="textpart" n="A"><head>Eastern pillar</head>
+                    
+                    <ab>
+                        <lb n="1"/><hi rend="grantha">śrī</hi>
+                    </ab>
+                    
+                    <p>
+                        <lb n="2"/>Araṅka
+                        <lb n="3" break="no"/><choice><orig>n</orig><reg>ṉ</reg></choice> peri
+                        <lb n="4" break="no"/>yā<choice><orig>n</orig><reg>ṉ</reg></choice> <g ref="sym:flourish-taperOut" type="punctuation">.</g>
+                    </p>   
+                    
+                </div>
                 
-                <p>
-                    <lb n="2"/>Araṅka
-                    <lb n="3" break="no"/><choice><orig>n</orig><reg>ṉ</reg></choice> peri
-                    <lb n="4" break="no"/>yā<choice><orig>n</orig><reg>ṉ</reg></choice>-ā
-                </p>   
+                <div type="textpart" n="B"><head>Western pillar</head>
+                    
+                    <ab>
+                        <lb n="1"/><hi rend="grantha">śrī</hi>
+                    </ab>
+                    
+                    <p>
+                        <lb n="2"/>muṉai<unclear>y</unclear>
+                        <lb n="3" break="no"/><unclear>ā</unclear>ṉ taṉ
+                        <lb n="4" break="no"/>ṉiccaṉ
+                        <lb n="5"/><g ref="sym:flourish-taperOut" type="punctuation">.</g>
+                    </p>   
+                    
+                </div>
                 
             </div>
             
             <div type="apparatus">
                 
-                <listApp>                    
-                    
-                    <app loc="0">
-                        <lem></lem>
-                        <rdg source="bib:Rajan2026_01"></rdg>
-                    </app>    
-                    
-                    <app loc="3">
-                        <lem>peri
-                    <lb n="4" break="no"/>yā<choice><orig>n</orig><reg>ṉ</reg></choice>ā</lem>
-                        <rdg source="bib:Rajan2026_01">peri
-                    <lb n="4" break="no"/>yān</rdg>
-                    </app>                    
-                    
-                </listApp>    			
+                <div type="textpart" n="A"><head>Eastern pillar</head>
+                    <listApp>                    
+                        
+                        <app loc="0">
+                            <lem></lem>
+                            <rdg source="bib:Rajan2026_01"></rdg>
+                        </app>    
+                        
+                        <app loc="3">
+                            <lem>peri
+                                <lb n="4" break="no"/>yā<choice><orig>n</orig><reg>ṉ</reg></choice> <g ref="sym:doubleBar" type="punctuation">.</g></lem>
+                            <rdg source="bib:Rajan2026_01">peri
+                                <lb n="4" break="no"/>yān</rdg>
+                        </app>                    
+                        
+                    </listApp>
+                </div>
                 
             </div>
             
             <div type="translation" resp="part:emfr">
                 
-                <p n="1">
-                    Fortune!
-                </p>
+                <div type="textpart" n="A"><head>Eastern pillar</head>
+                    <p n="1">
+                        Fortune!
+                    </p>
+                    
+                    <p n="2-4">
+                        Araṅkaṉ Periyāṉ.
+                    </p>
+                </div>
                 
-                <p n="2-4">
-                    Araṅkaṉ Periyāṉ
-                </p>
+                <div type="textpart" n="B"><head>Western pillar</head>
+                    
+                    <p n="1">
+                        Fortune!
+                    </p>
+                    
+                    <p n="2-5">
+                        Muṉai<unclear>yā</unclear>ṉ Taṉṉiccaṉ...
+                    </p>
+                </div>
                 
             </div>
             
             <div type="commentary">
-                
+                <p>Included in the Pallava corpus based on paleography (9th century) and provenance (Tirumayam taluk, Putukkōṭṭai district).</p>
             </div>
             
             <div type="bibliography">
@@ -103,14 +137,20 @@
                 <!--<p>Reported in <bibl><ptr target="bib:ARIE..."/></bibl> (ARIE/...).</p>-->
                 
                 <p>
-                    Edited in <bibl><ptr target="bib:Rajan2026_01"/></bibl>, with visual documentation.
+                    Edited in <bibl><ptr target="bib:Iracentiran2017_01"/></bibl>, with visual documentation.
+                    Inscription on eastern pillar edited in <bibl><ptr target="bib:Rajan2026_01"/></bibl>, with visual documentation.
                 </p>
                 
-                <p>This edition by Emmanuel Francis, based on <bibl><ptr target="bib:Rajan2026_01"/></bibl>.</p>
+                <p>This edition by Emmanuel Francis, based on previous editions and visual documentation therein.</p>
                 
                 
                 <listBibl type="primary">
                     
+                    <bibl n="I">
+                        <ptr target="bib:Iracentiran2017_01"/>
+                        <citedRange unit="page">134</citedRange>
+                        <citedRange unit="item">TBC</citedRange>
+                    </bibl>  
                     
                     <bibl n="R">
                         <ptr target="bib:Rajan2026_01"/>
