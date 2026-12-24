@@ -107,7 +107,7 @@
             </div>
             
             <div type="commentary">
-                <p>The regnal year is presumably that of the donor Arikulakesarn Muttaraiyar.</p>
+                <p>The regnal year is presumably that of the commissioner Arikulakesarn Muttaraiyar.</p>
             </div>
             
             <div type="bibliography">
@@ -115,14 +115,21 @@
                 <!--<p>Reported in <bibl><ptr target="bib:ARIE..."/></bibl> (ARIE/...).</p>-->
                 
                 <p>
+                    Edited in <bibl><ptr target="bib:Iracentiran2017_01"/></bibl>, with visual documentation.
                     Edited in <bibl><ptr target="bib:Rajan2026_01"/></bibl>, with visual documentation.
                 </p>
                 
-                <p>This edition by Emmanuel Francis, based on <bibl><ptr target="bib:Rajan2026_01"/></bibl>.</p>
+                <p>This edition by Emmanuel Francis, based on previous editions.</p>
+                <p>Visual documentation: <ref target="https://eap.bl.uk/archive-file/EAP1293-1-58-1">EAP1293-1-58-1</ref>.</p>
                 
                 
                 <listBibl type="primary">
                     
+                    <bibl n="I">
+                        <ptr target="bib:Iracentiran2017_01"/>
+                        <citedRange unit="page">248</citedRange>
+                        <citedRange unit="item">TBC</citedRange>
+                    </bibl>  
                     
                     <bibl n="R">
                         <ptr target="bib:Rajan2026_01"/>

@@ -54,14 +54,14 @@
                     
                     <lb n="1"/>kō-vic<choice><orig>e</orig><reg>ai</reg></choice>ya-ma
                     <lb n="2" break="no"/>yēntira-parumaṟku
-                    <lb n="3"/>muppatu nālk-āva
+                    <lb n="3"/>muppatu nālk-ā<hi rend="check">va</hi>
                     <lb n="4" break="no"/>tu 
                 </p>
                 
                 <p>
                     paṉṉaṉāṭu c<choice><orig>i</orig><reg>ī</reg></choice>ruḻiyār ā
                     <lb n="5" break="no"/>ḷa koṭi koṇṭal koṇṭarōṭu                    
-                    <lb n="6"/><unclear>ta</unclear> <gap reason="lost"/> pa<unclear>ṇa</unclear> vaṉār
+                    <lb n="6"/><unclear>ta</unclear> <gap reason="lost"/> pa<unclear>ṇa</unclear>vaṉār
                     <lb n="7"/><unclear>ṭṭi</unclear>yār
                     <lb n="8"/>k<choice><orig>i</orig><reg>ī</reg></choice>ran<unclear>tai</unclear>
                     <lb n="9"/><unclear>mo</unclear>kkaṉ
@@ -117,7 +117,7 @@
             <div type="bibliography">
                 
                 <p>
-                    Edited in <bibl><ptr target="bib:Muttaracu2020_01"/></bibl> (Āvaṇam 31.82.2).
+                    Edited in <bibl><ptr target="bib:Muttaracu2020_01"/></bibl> (Āvaṇam 31.82.2), with visual documentation.
                 </p>
                 
                 <p>This digital edition by Emmanuel Francis, based on <bibl><ptr target="bib:Muttaracu2020_01"/></bibl>.</p>

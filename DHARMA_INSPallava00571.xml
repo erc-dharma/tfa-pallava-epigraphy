@@ -68,7 +68,7 @@
                     <lb n="1v2=2"/>-bhāgavatasya bhāradvāja-sagotrasya pallavānām mahārājasya śrī-vijaya-śiva-siṅhavarmma          
                     <lb n="1v3=3"/>ṇaḥ vijaya-kalyāṇābhyudaya-karaḥ saṃvatsaraḥ pañcaviṃṣaḥ karttika-śukla-pakṣa-dvādaśī-tithiḥ
                     <pb n="2r"/>
-                    <lb n="2r1=4"/>Uttara-proṣṭhapadā-nakṣatra Anayānupūrvyā Upendra-sama-vīryyasya sarvvatra-prakhyāta-ya
+                    <lb n="2r1=4"/>Uttara-proṣṭhapadā-nakṣatra<supplied reason="omitted">ḥ</supplied> Anayānupūrvyā Upendra-sama-vīryyasya sarvvatra-prakhyāta-ya
                     <lb n="2r2=5"/>śaso mahārājasya śrī-vijaya-skandava<unclear>r</unclear>mmaṇaḥ pautraḥ Amṛta-viṣa-sama-prasāda-kopasya
                     <lb n="2r3=6"/>pratāpopanata-rāja-maṇḍalasya sakala-dakṣiṇā-paṭhādhipateḥ mahār<choice><sic>a</sic><corr>ā</corr></choice>jasya śrī-nandi
                     <pb n="2v"/>
@@ -126,23 +126,14 @@
                                
                 <p>This edition by Emmanuel Francis, based on visual documentation available on the internet. Thanks to Centamiḻ Celvaṉ for pointing out this inscription and sending relevant documentation. Complete visual documentation yet to be obtained.</p>
                                 
-                <listBibl type="primary">
-                    
-                    <bibl n="P1">
-                        <ptr target="bib:Pirakas+al2024_01"/>
+                <!--<listBibl type="primary">
+                                        
+                    <bibl>
+                        <ptr target="bib:"/>
+                        <citedRange unit="page"></citedRange>
                     </bibl>
-                    
-                    <bibl n="P2">
-                        <ptr target="bib:Palamurukan+al2025_01"/>
-                        <citedRange unit="page">205</citedRange>
-                    </bibl>
-                    
-                    <bibl n="R">
-                        <ptr target="bib:Rajan2026_01"/>
-                        <citedRange unit="page">214-215</citedRange>
-                    </bibl>                    
-                    
-                </listBibl>
+                                        
+                </listBibl>-->
                 
                 <!--<listBibl type="secondary">
                     

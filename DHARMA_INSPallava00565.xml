@@ -51,14 +51,15 @@
             <div type="edition" xml:lang="tam-Latn" rendition="class:vaṭṭeḻuttu maturity:vernacular">
                 
                 <p>
-                    <milestone n="A" unit="zone" type="pagelike"/>
+                    <milestone n="A" unit="zone" type="pagelike"/><label>Left of the Goddess’ head</label>
                     <lb n="1"/>nan·tīccuvara-paruma
                     <lb n="2" break="no"/>ṟ·ku yāṇṭ’ iraṇṭ-<unclear>ā</unclear>
                     <lb n="3" break="no"/>vatu
                 </p>
                 <p>
                     taṇṭap·pāṭi
-                    <milestone n="b" unit="zone" type="pagelike"/><lb n="4"/>Uṭaiya taṇṭarakki vē
+                    <milestone n="b" unit="zone" type="pagelike"/><label>Right of the Goddess’ head</label>
+                    <lb n="4"/>Uṭaiya taṇṭarakki vē
                     <lb n="5" break="no"/>mpaṉ ceyvittatu
                 </p>
                 
@@ -89,7 +90,7 @@
             <div type="bibliography">
                 
                 <p>
-                    Reported on <ref target="https://www.facebook.com/bala.murugan.5268750/posts/pfbid0ZAW6YgJh4KGCYakdC8pJp5hDcnXehY9bbgFTkXWHhJUkmQq9itm1SLhv3dhpcQZ7l?rdid=c2OCXgH9dau2qXwT">Bala Murugan Facebook, August 13, 2025</ref>.
+                    Reported in local newpapers and on <ref target="https://www.facebook.com/bala.murugan.5268750/posts/pfbid0ZAW6YgJh4KGCYakdC8pJp5hDcnXehY9bbgFTkXWHhJUkmQq9itm1SLhv3dhpcQZ7l?rdid=c2OCXgH9dau2qXwT">Bala Murugan Facebook</ref> (August 13, 2025).
                 </p>
                 
                 <p>This edition by Emmanuel Francis, based on visual documentation available on the internet. Thanks to Centamiḻ Celvaṉ for pointing out this inscription and sending relevant documentation.</p>
