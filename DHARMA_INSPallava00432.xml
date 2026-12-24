@@ -56,7 +56,7 @@
                     <lb n="1"/><hi rend="grantha">śrī</hi>-kō-vicai<supplied reason="omitted">ya</supplied>-nanti-vi<supplied reason="omitted">k</supplied>kira
                     <lb n="2" break="no"/>ma-paruma<choice><orig>r</orig><reg>ṟ</reg></choice>ku yāṇṭu Ēḻu
                     <lb n="3" break="no"/>patt’ ē<choice><sic>ḻḻ</sic><corr>ḻ</corr></choice>-āvatiṉ pala
-                    <lb n="4" break="no"/><choice><orig>n</orig><reg>ṉ</reg></choice> <hi rend="check"><choice><unclear>I</unclear><unclear>pi</unclear></choice>mu</hi>ri ceykai
+                    <lb n="4" break="no"/><choice><orig>n</orig><reg>ṉ</reg></choice> I-muri ceykai
                 </p>
                 
             </div>
@@ -78,8 +78,7 @@
                     </app>
                     
                     <app loc="4">
-                        <lem><choice><unclear>I</unclear><unclear>pi</unclear></choice>muri</lem>
-                        <rdg source="bib:MankaiRakavan2002_01">Imuri</rdg>            
+                        <lem source="bib:MankaiRakavan2002_01 bib:Rajan2026_01">Imuri</lem>
                         <rdg source="bib:Pankaj2019_01">pimūri</rdg>
                     </app>
                     
