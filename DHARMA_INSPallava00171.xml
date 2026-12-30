@@ -67,7 +67,7 @@
                     Ivv-ūr-c cēri vicaiya-nal<unclear>lu</unclear>
                     <lb n="5" break="no"/>ḻāṉ māṟaṅkāḷiyiṭai koṇṭa t<choice><orig>i</orig><reg>ī</reg></choice>pam oṉṟu
                     <lb n="6" break="no"/>kku-c cempoṉ campirāṇi'p paḻaṅ-kā<unclear>ci</unclear>
-                    <lb n="7" break="no"/>ṉōṭ’ urai y-oppatu Ūrāṭukallāl <num value="110"><g type="numeral">100</g> <g type="numeral">10</g></num>
+                    <lb n="7" break="no"/>ṉōṭ’ urai y-oppatu Ūrāṭukallāl <num value="110"><g type="numeral">100</g> <g type="numeral">10</g></num> <supplied reason="lost"><g ref="sym:tam-kalancu" type="ideogram">@</g></supplied>
                     <lb n="8"/>ṉūṟ<unclear>ṟ' o</unclear>ru<unclear>pa</unclear>tiṉ kaḻañcu
                 </p>
                 <p>
@@ -146,8 +146,8 @@
                 <listApp>  
                     
                     <app loc="7">
-                        <lem><num value="110"><g type="numeral">100</g> <g type="numeral">10</g></num> <unclear>{symbol}</unclear></lem>
-                        <rdg source="bib:KrishnaSastri1925_01"><num value="110"><g type="numeral">100</g> <g type="numeral">10</g></num> <unclear>{symbol}</unclear></rdg>			
+                        <lem><num value="110"><g type="numeral">100</g> <g type="numeral">10</g></num> <supplied reason="lost"><g ref="sym:tam-kalancu" type="ideogram">@</g></supplied></lem>
+                        <rdg source="bib:KrishnaSastri1925_01"><num value="110"><g type="numeral">100</g> <g type="numeral">10</g></num> <unclear><g ref="sym:tam-kalancu" type="ideogram">@</g></unclear></rdg>			
                     </app>
                     
                     <app loc="45">
@@ -202,7 +202,7 @@
                 
                 <p>Reported in <bibl><ptr target="bib:ARIE1894-1895"/></bibl> (ARIE/1894-1895/B/1895/17).</p>
                 
-                <p>Edited in <bibl><ptr target="bib:KrishnaSastri1925_01"/></bibl> (SII 5.572). Text and summary in <bibl><ptr target="bib:Mahalingam1988_01"/></bibl> (IP 171).</p>
+                <p>Edited in <bibl><ptr target="bib:KrishnaSastri1925_01"/></bibl> (<ref target="DHARMA_INSSIIv05p1i0572.xml">SII 5.572</ref>). Text and summary in <bibl><ptr target="bib:Mahalingam1988_01"/></bibl> (IP 171).</p>
                 <p>This digital edition by Emmanuel Francis, based on previous edition(s).</p>
                 
                 <listBibl type="primary">
